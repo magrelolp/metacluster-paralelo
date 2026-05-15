@@ -1,0 +1,9 @@
+{
+  "id": "ex_quebra_fundo",
+  "title": "Quebra de um Cluster no Fundo",
+  "mode": "exercise",
+  "exercise_type": "quebra_fundo",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Identifique uma Quebra de um Cluster no Fundo. Clique nos 4 clusters CONSECUTIVOS: 3 Vendas (a 3a com volume maior que a 2a = EV) + 1 Compra com a POC no terco do meio ou no terco de cima do cluster.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

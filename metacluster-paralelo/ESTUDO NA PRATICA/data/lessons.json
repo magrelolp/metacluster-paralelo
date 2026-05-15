@@ -1,0 +1,145 @@
+{
+    "version": 2,
+    "lessons": [
+        {
+            "id": "demo_intro",
+            "title": "Introducao: o que e um cluster?",
+            "description": "Construa um cluster de compra e um de venda passo a passo. Cada nivel, corpo, POC e pavio explicado de forma simples.",
+            "category": "Introducao",
+            "cat": "intro",
+            "clusters": 33,
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_sai_topo",
+            "title": "Excesso que Sai no Topo (EX.SAI Topo)",
+            "description": "Identifique a Exaustao Compradora em dias reais de XAUUSD (XAUUSDm). Clique nos 4 clusters que formam o padrao: Compra, Compra com volume maior, Venda, Venda.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_sai_fundo",
+            "title": "Excesso que Sai no Fundo (EX.SAI Fundo)",
+            "description": "Identifique a Exaustao Vendedora em dias reais. Padrao espelhado do EX.SAI Topo: Venda, Venda com volume maior, Compra, Compra.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_ec",
+            "title": "Excesso de Compra (EC)",
+            "description": "Clique no cluster que e um Excesso de Compra: duas compras consecutivas com o segundo tendo volume maior que o primeiro.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_ac",
+            "title": "Ausencia de Compra (AC)",
+            "description": "Clique no cluster que e uma Ausencia de Compra: duas compras consecutivas com o segundo tendo volume menor que o primeiro.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_ev",
+            "title": "Excesso de Venda (EV)",
+            "description": "Clique no cluster que e um Excesso de Venda: duas vendas consecutivas com o segundo tendo volume maior que o primeiro.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_av",
+            "title": "Ausencia de Venda (AV)",
+            "description": "Clique no cluster que e uma Ausencia de Venda: duas vendas consecutivas com o segundo tendo volume menor que o primeiro.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_pc",
+            "title": "Progressao de Compra (P.C)",
+            "description": "Clique no cluster do meio de 3 compras consecutivas, onde o do meio tem o MAIOR volume (pico).",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_rc",
+            "title": "Regressao de Compra (R.C)",
+            "description": "Clique no cluster do meio de 3 compras consecutivas, onde o do meio tem o MENOR volume (vale).",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_pv",
+            "title": "Progressao de Venda (P.V)",
+            "description": "Clique no cluster do meio de 3 vendas consecutivas, onde o do meio tem o MAIOR volume (pico).",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_rv",
+            "title": "Regressao de Venda (R.V)",
+            "description": "Clique no cluster do meio de 3 vendas consecutivas, onde o do meio tem o MENOR volume (vale).",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_quebra_topo",
+            "title": "Quebra de um Cluster no Topo",
+            "description": "Estrategia QUEBRA UM CLUSTER TOPO do Oraculo. Identifique: Compra, Compra, Compra com volume maior (EC), Venda.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "ex_quebra_fundo",
+            "title": "Quebra de um Cluster no Fundo",
+            "description": "Padrao espelhado da Quebra no Topo. Identifique: Venda, Venda, Venda com volume maior (EV), Compra.",
+            "category": "Exercicios",
+            "cat": "exercicios",
+            "clusters": "MetaTrader 5 (MT5) real",
+            "entries": 0,
+            "quiz": false
+        },
+        {
+            "id": "quiz_ec",
+            "title": "Quiz: Excesso de Compra (EC)",
+            "description": "Animacao de clusters reais que pausa em momentos chave e pergunta sobre EC. Responda pra ver a explicacao e continuar.",
+            "category": "Quiz",
+            "cat": "quiz",
+            "clusters": "animacao real",
+            "entries": 0,
+            "quiz": true
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ex_sai_topo",
+  "title": "Excesso que Sai no Topo (EX.SAI Topo)",
+  "mode": "exercise",
+  "exercise_type": "ex_sai_topo",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Identifique um Excesso que Sai no Topo (EX.SAI Topo). Clique nos 4 clusters CONSECUTIVOS que formam o padrao: Compra, Compra com volume maior (pico), Venda, Venda.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

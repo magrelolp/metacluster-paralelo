@@ -1,0 +1,7 @@
+flask>=3.0
+cryptography>=41.0
+gunicorn>=21.0
+# COPY trading WebSocket server-side (master->slaves real-time)
+flask-socketio>=5.3
+# Requests usado por gamma_scheduler + admin_ui pra HTTP calls
+requests>=2.31

@@ -1,0 +1,9 @@
+{
+  "id": "ex_pc",
+  "title": "Progressao de Compra (P.C)",
+  "mode": "exercise",
+  "exercise_type": "pc",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Clique no cluster do meio de uma Progressao de Compra (P.C): 3 compras consecutivas, o do meio com o maior volume.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ex_rc",
+  "title": "Regressao de Compra (R.C)",
+  "mode": "exercise",
+  "exercise_type": "rc",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Clique no cluster do meio de uma Regressao de Compra (R.C): 3 compras consecutivas, o do meio com o menor volume.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

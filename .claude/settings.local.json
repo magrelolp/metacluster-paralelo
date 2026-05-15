@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(copy:*)",
+      "Bash(cmd /c copy:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(del /f \"\\\\?\\\\C:\\\\Users\\\\herbert\\\\metacluster-paralelo\\\\metacluster-paralelo\\\\ORACULO SETUP\\\\nul\")",
+      "Bash(del /f \"\\\\?\\\\C:\\\\Users\\\\herbert\\\\metacluster-paralelo\\\\nul\")",
+      "Bash(powershell -Command \"Remove-Item -Force -LiteralPath ''\\\\?\\\\C:\\\\Users\\\\herbert\\\\metacluster-paralelo\\\\metacluster-paralelo\\\\ORACULO SETUP\\\\nul''; Remove-Item -Force -LiteralPath ''\\\\?\\\\C:\\\\Users\\\\herbert\\\\metacluster-paralelo\\\\nul''\")"
+    ]
+  }
+}

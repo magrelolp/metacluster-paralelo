@@ -1,0 +1,9 @@
+{
+  "id": "ex_sai_fundo",
+  "title": "Excesso que Sai no Fundo (EX.SAI Fundo)",
+  "mode": "exercise",
+  "exercise_type": "ex_sai_fundo",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Identifique um Excesso que Sai no Fundo (EX.SAI Fundo). Clique nos 4 clusters CONSECUTIVOS que formam o padrao: Venda, Venda com volume maior (vale), Compra, Compra.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

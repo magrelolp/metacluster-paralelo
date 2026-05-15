@@ -1,0 +1,1263 @@
+{
+  "id": "quiz_pc",
+  "title": "Quiz: Progressao de Compra (P.C)",
+  "mode": "quiz",
+  "quiz_type": "pc",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Progressao de Compra (P.C) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 39 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 20,
+      "reveal_cluster": 22,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.2K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.2K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 17.9K (> 4.2K) — o pico. O proximo (em branco) tem volume 4.8K (< 17.9K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 21
+    },
+    {
+      "at_cluster": 27,
+      "reveal_cluster": 29,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.7K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 12.7K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 75.4K (> 12.7K) — o pico. O proximo (em branco) tem volume 26.4K (< 75.4K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 12.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 28
+    },
+    {
+      "at_cluster": 32,
+      "reveal_cluster": 34,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.0K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.0K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 19.8K (> 3.0K) — o pico. O proximo (em branco) tem volume 8.6K (< 19.8K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 3.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 33
+    },
+    {
+      "at_cluster": 69,
+      "reveal_cluster": 71,
+      "question": "O cluster ATUAL eh de COMPRA com volume 23.6K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 23.6K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 90.6K (> 23.6K) — o pico. O proximo (em branco) tem volume 19.5K (< 90.6K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 23.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 70
+    },
+    {
+      "at_cluster": 136,
+      "reveal_cluster": 138,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.0K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.0K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 10.3K (> 5.0K) — o pico. O proximo (em branco) tem volume 5.1K (< 10.3K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 137
+    },
+    {
+      "at_cluster": 153,
+      "reveal_cluster": 155,
+      "question": "O cluster ATUAL eh de COMPRA com volume 22.7K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 22.7K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 37.2K (> 22.7K) — o pico. O proximo (em branco) tem volume 3.8K (< 37.2K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 22.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 154
+    },
+    {
+      "at_cluster": 168,
+      "reveal_cluster": 170,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.0K (> 3.3K) — o pico. O proximo (em branco) tem volume 1.5K (< 4.0K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 169
+    },
+    {
+      "at_cluster": 185,
+      "reveal_cluster": 187,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.0K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.0K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 5.3K (> 4.0K) — o pico. O proximo (em branco) tem volume 3.0K (< 5.3K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 186
+    },
+    {
+      "at_cluster": 203,
+      "reveal_cluster": 205,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.7K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.9K (> 1.7K) — o pico. O proximo (em branco) tem volume 1.8K (< 6.9K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 204
+    },
+    {
+      "at_cluster": 205,
+      "reveal_cluster": 207,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.8K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.3K (> 1.8K) — o pico. O proximo (em branco) tem volume 1.8K (< 3.3K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 206
+    },
+    {
+      "at_cluster": 207,
+      "reveal_cluster": 209,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.8K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 7.9K (> 1.8K) — o pico. O proximo (em branco) tem volume 1.5K (< 7.9K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 208
+    },
+    {
+      "at_cluster": 485,
+      "reveal_cluster": 487,
+      "question": "O cluster ATUAL eh de COMPRA com volume 37.4K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 37.4K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 78.2K (> 37.4K) — o pico. O proximo (em branco) tem volume 41.6K (< 78.2K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 37.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 486
+    },
+    {
+      "at_cluster": 547,
+      "reveal_cluster": 549,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.0K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 14.0K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 125.8K (> 14.0K) — o pico. O proximo (em branco) tem volume 16.9K (< 125.8K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 14.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 548
+    },
+    {
+      "at_cluster": 549,
+      "reveal_cluster": 551,
+      "question": "O cluster ATUAL eh de COMPRA com volume 16.9K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 16.9K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 41.3K (> 16.9K) — o pico. O proximo (em branco) tem volume 1.8K (< 41.3K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 16.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 550
+    },
+    {
+      "at_cluster": 556,
+      "reveal_cluster": 558,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.6K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 7.6K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 19.5K (> 7.6K) — o pico. O proximo (em branco) tem volume 1.7K (< 19.5K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 557
+    },
+    {
+      "at_cluster": 575,
+      "reveal_cluster": 577,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.0K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 18.0K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 42.5K (> 18.0K) — o pico. O proximo (em branco) tem volume 1.9K (< 42.5K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 18.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 576
+    },
+    {
+      "at_cluster": 588,
+      "reveal_cluster": 590,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 5.2K (> 3.3K) — o pico. O proximo (em branco) tem volume 1.8K (< 5.2K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 589
+    },
+    {
+      "at_cluster": 593,
+      "reveal_cluster": 595,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.8K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 39.0K (> 1.8K) — o pico. O proximo (em branco) tem volume 1.7K (< 39.0K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 594
+    },
+    {
+      "at_cluster": 626,
+      "reveal_cluster": 628,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.5K (> 1.5K) — o pico. O proximo (em branco) tem volume 3.7K (< 4.5K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 627
+    },
+    {
+      "at_cluster": 662,
+      "reveal_cluster": 664,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.6K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 6.6K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 14.4K (> 6.6K) — o pico. O proximo (em branco) tem volume 2.8K (< 14.4K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 6.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 663
+    },
+    {
+      "at_cluster": 677,
+      "reveal_cluster": 679,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.6K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 6.6K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 28.7K (> 6.6K) — o pico. O proximo (em branco) tem volume 2.4K (< 28.7K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 6.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 678
+    },
+    {
+      "at_cluster": 681,
+      "reveal_cluster": 683,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.4K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 9.4K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 12.6K (> 9.4K) — o pico. O proximo (em branco) tem volume 4.3K (< 12.6K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 682
+    },
+    {
+      "at_cluster": 694,
+      "reveal_cluster": 696,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.2K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.2K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 43.0K (> 5.2K) — o pico. O proximo (em branco) tem volume 26.3K (< 43.0K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 695
+    },
+    {
+      "at_cluster": 699,
+      "reveal_cluster": 701,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 10.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 34.8K (> 10.3K) — o pico. O proximo (em branco) tem volume 6.4K (< 34.8K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 700
+    },
+    {
+      "at_cluster": 710,
+      "reveal_cluster": 712,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.9K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.9K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 22.0K (> 3.9K) — o pico. O proximo (em branco) tem volume 14.6K (< 22.0K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 3.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 711
+    },
+    {
+      "at_cluster": 716,
+      "reveal_cluster": 718,
+      "question": "O cluster ATUAL eh de COMPRA com volume 13.6K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 13.6K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 18.2K (> 13.6K) — o pico. O proximo (em branco) tem volume 13.7K (< 18.2K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 13.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 717
+    },
+    {
+      "at_cluster": 733,
+      "reveal_cluster": 735,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 13.6K (> 4.5K) — o pico. O proximo (em branco) tem volume 2.7K (< 13.6K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 734
+    },
+    {
+      "at_cluster": 768,
+      "reveal_cluster": 770,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 9.3K (> 4.3K) — o pico. O proximo (em branco) tem volume 2.9K (< 9.3K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 769
+    },
+    {
+      "at_cluster": 793,
+      "reveal_cluster": 795,
+      "question": "O cluster ATUAL eh de COMPRA com volume 15.1K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 15.1K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 23.6K (> 15.1K) — o pico. O proximo (em branco) tem volume 4.0K (< 23.6K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 15.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 794
+    },
+    {
+      "at_cluster": 796,
+      "reveal_cluster": 798,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 19.0K (> 5.5K) — o pico. O proximo (em branco) tem volume 2.9K (< 19.0K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 797
+    },
+    {
+      "at_cluster": 814,
+      "reveal_cluster": 816,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.7K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 6.7K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 19.5K (> 6.7K) — o pico. O proximo (em branco) tem volume 5.6K (< 19.5K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 6.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 815
+    },
+    {
+      "at_cluster": 820,
+      "reveal_cluster": 822,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 18.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 58.7K (> 18.3K) — o pico. O proximo (em branco) tem volume 6.9K (< 58.7K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 18.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 821
+    },
+    {
+      "at_cluster": 840,
+      "reveal_cluster": 842,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.7K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.7K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 35.1K (> 5.7K) — o pico. O proximo (em branco) tem volume 10.3K (< 35.1K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 841
+    },
+    {
+      "at_cluster": 842,
+      "reveal_cluster": 844,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.3K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 10.3K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 21.9K (> 10.3K) — o pico. O proximo (em branco) tem volume 6.9K (< 21.9K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 843
+    },
+    {
+      "at_cluster": 866,
+      "reveal_cluster": 868,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 25.1K (> 4.5K) — o pico. O proximo (em branco) tem volume 17.1K (< 25.1K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 867
+    },
+    {
+      "at_cluster": 889,
+      "reveal_cluster": 891,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.4K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.4K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 94.4K (> 5.4K) — o pico. O proximo (em branco) tem volume 13.4K (< 94.4K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 890
+    },
+    {
+      "at_cluster": 911,
+      "reveal_cluster": 913,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 45.8K (> 4.5K) — o pico. O proximo (em branco) tem volume 7.5K (< 45.8K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 912
+    },
+    {
+      "at_cluster": 913,
+      "reveal_cluster": 915,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.5K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 7.5K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 18.9K (> 7.5K) — o pico. O proximo (em branco) tem volume 14.4K (< 18.9K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 7.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 914
+    },
+    {
+      "at_cluster": 921,
+      "reveal_cluster": 923,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.1K. Para que os dois proximos clusters formem uma Progressao de Compra (P.C), com o proximo sendo o PICO, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.1K (o pico)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 11.6K (> 5.1K) — o pico. O proximo (em branco) tem volume 11.1K (< 11.6K), confirmando que o do meio eh mesmo o PICO de uma P.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MENOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor no meio = R.C (Regressao), nao P.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "P.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Tanto faz, so o volume decide",
+          "correct": false,
+          "explain_wrong": "Alem do volume ser o maior, os 3 clusters precisam todos ser de COMPRA."
+        }
+      ],
+      "highlight_cluster": 922
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

@@ -1,0 +1,2898 @@
+{
+  "id": "quiz_ac",
+  "title": "Quiz: Ausencia de Compra (AC)",
+  "mode": "quiz",
+  "quiz_type": "ac",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Ausencia de Compra (AC) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 93 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 21,
+      "reveal_cluster": 22,
+      "question": "O cluster ATUAL eh de COMPRA com volume 17.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 17.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 17.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.8K (< 17.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 28,
+      "reveal_cluster": 29,
+      "question": "O cluster ATUAL eh de COMPRA com volume 75.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 75.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 75.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 26.4K (< 75.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 31,
+      "reveal_cluster": 32,
+      "question": "O cluster ATUAL eh de COMPRA com volume 31.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 31.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 31.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.0K (< 31.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 33,
+      "reveal_cluster": 34,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 19.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 19.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 8.6K (< 19.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 36,
+      "reveal_cluster": 37,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 12.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 12.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.9K (< 12.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 49,
+      "reveal_cluster": 50,
+      "question": "O cluster ATUAL eh de COMPRA com volume 21.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 21.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 21.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 15.3K (< 21.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 55,
+      "reveal_cluster": 56,
+      "question": "O cluster ATUAL eh de COMPRA com volume 41.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 41.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 41.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 8.3K (< 41.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 65,
+      "reveal_cluster": 66,
+      "question": "O cluster ATUAL eh de COMPRA com volume 60.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 60.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 60.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 10.4K (< 60.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 70,
+      "reveal_cluster": 71,
+      "question": "O cluster ATUAL eh de COMPRA com volume 90.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 90.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 90.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 19.5K (< 90.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 83,
+      "reveal_cluster": 84,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4187.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4187.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4187.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 16.6K (< 4187.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 89,
+      "reveal_cluster": 90,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4183.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4183.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4183.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 23.1K (< 4183.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 94,
+      "reveal_cluster": 95,
+      "question": "O cluster ATUAL eh de COMPRA com volume 44.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 44.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 44.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 31.9K (< 44.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 109,
+      "reveal_cluster": 110,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4184.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4184.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4184.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.7K (< 4184.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 137,
+      "reveal_cluster": 138,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 5.1K (< 10.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 138,
+      "reveal_cluster": 139,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.1K (< 5.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 139,
+      "reveal_cluster": 140,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 2.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 148,
+      "reveal_cluster": 149,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 1.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 154,
+      "reveal_cluster": 155,
+      "question": "O cluster ATUAL eh de COMPRA com volume 37.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 37.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 37.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.8K (< 37.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 169,
+      "reveal_cluster": 170,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 4.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 174,
+      "reveal_cluster": 175,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.3K (< 3.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 186,
+      "reveal_cluster": 187,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.0K (< 5.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 187,
+      "reveal_cluster": 188,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.6K (< 3.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 188,
+      "reveal_cluster": 189,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 1.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 189,
+      "reveal_cluster": 190,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 1.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 202,
+      "reveal_cluster": 203,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.7K (< 4.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 204,
+      "reveal_cluster": 205,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 6.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 206,
+      "reveal_cluster": 207,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 3.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 208,
+      "reveal_cluster": 209,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 7.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 211,
+      "reveal_cluster": 212,
+      "question": "O cluster ATUAL eh de COMPRA com volume 28.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 28.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 28.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 7.0K (< 28.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 222,
+      "reveal_cluster": 223,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4183.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4183.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4183.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 77.6K (< 4183.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 223,
+      "reveal_cluster": 224,
+      "question": "O cluster ATUAL eh de COMPRA com volume 77.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 77.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 77.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 29.6K (< 77.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 224,
+      "reveal_cluster": 225,
+      "question": "O cluster ATUAL eh de COMPRA com volume 29.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 29.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 29.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 20.1K (< 29.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 253,
+      "reveal_cluster": 254,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 8.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 8.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 8.2K (< 8.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 311,
+      "reveal_cluster": 312,
+      "question": "O cluster ATUAL eh de COMPRA com volume 60.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 60.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 60.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 29.3K (< 60.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 460,
+      "reveal_cluster": 461,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 3.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 466,
+      "reveal_cluster": 467,
+      "question": "O cluster ATUAL eh de COMPRA com volume 125.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 125.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 125.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 104.1K (< 125.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 486,
+      "reveal_cluster": 487,
+      "question": "O cluster ATUAL eh de COMPRA com volume 78.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 78.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 78.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 41.6K (< 78.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 548,
+      "reveal_cluster": 549,
+      "question": "O cluster ATUAL eh de COMPRA com volume 125.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 125.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 125.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 16.9K (< 125.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 550,
+      "reveal_cluster": 551,
+      "question": "O cluster ATUAL eh de COMPRA com volume 41.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 41.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 41.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 41.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 554,
+      "reveal_cluster": 555,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.8K (< 7.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 557,
+      "reveal_cluster": 558,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 19.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 19.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.7K (< 19.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 576,
+      "reveal_cluster": 577,
+      "question": "O cluster ATUAL eh de COMPRA com volume 42.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 42.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 42.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.9K (< 42.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 585,
+      "reveal_cluster": 586,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4163.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4163.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4163.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 11.8K (< 4163.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 586,
+      "reveal_cluster": 587,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 11.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 11.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.7K (< 11.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 589,
+      "reveal_cluster": 590,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 5.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 592,
+      "reveal_cluster": 593,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.8K (< 9.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 594,
+      "reveal_cluster": 595,
+      "question": "O cluster ATUAL eh de COMPRA com volume 39.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 39.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 39.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.7K (< 39.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 599,
+      "reveal_cluster": 600,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4175.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4175.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4175.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.3K (< 4175.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 600,
+      "reveal_cluster": 601,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.4K (< 3.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 624,
+      "reveal_cluster": 625,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4172.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4172.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4172.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.6K (< 4172.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 625,
+      "reveal_cluster": 626,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 1.5K (< 2.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 627,
+      "reveal_cluster": 628,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.7K (< 4.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 648,
+      "reveal_cluster": 649,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4174.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4174.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4174.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 29.6K (< 4174.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 656,
+      "reveal_cluster": 657,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4172.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4172.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4172.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 7.9K (< 4172.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 661,
+      "reveal_cluster": 662,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 14.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 14.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.6K (< 14.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 663,
+      "reveal_cluster": 664,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 14.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 14.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.8K (< 14.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 671,
+      "reveal_cluster": 672,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.2K (< 6.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 672,
+      "reveal_cluster": 673,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.8K (< 4.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 678,
+      "reveal_cluster": 679,
+      "question": "O cluster ATUAL eh de COMPRA com volume 28.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 28.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 28.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.4K (< 28.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 682,
+      "reveal_cluster": 683,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 12.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 12.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.3K (< 12.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 689,
+      "reveal_cluster": 690,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 11.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 11.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.2K (< 11.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 692,
+      "reveal_cluster": 693,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 11.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.7K (< 11.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 695,
+      "reveal_cluster": 696,
+      "question": "O cluster ATUAL eh de COMPRA com volume 43.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 43.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 43.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 26.3K (< 43.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 696,
+      "reveal_cluster": 697,
+      "question": "O cluster ATUAL eh de COMPRA com volume 26.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 26.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 26.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 12.0K (< 26.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 700,
+      "reveal_cluster": 701,
+      "question": "O cluster ATUAL eh de COMPRA com volume 34.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 34.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 34.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.4K (< 34.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 711,
+      "reveal_cluster": 712,
+      "question": "O cluster ATUAL eh de COMPRA com volume 22.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 22.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 22.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 14.6K (< 22.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 717,
+      "reveal_cluster": 718,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 18.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 18.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 13.7K (< 18.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 718,
+      "reveal_cluster": 719,
+      "question": "O cluster ATUAL eh de COMPRA com volume 13.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 13.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 13.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 5.2K (< 13.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 719,
+      "reveal_cluster": 720,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.1K (< 5.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 720,
+      "reveal_cluster": 721,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.9K (< 4.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 734,
+      "reveal_cluster": 735,
+      "question": "O cluster ATUAL eh de COMPRA com volume 13.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 13.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 13.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.7K (< 13.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 744,
+      "reveal_cluster": 745,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 7.3K (< 9.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 759,
+      "reveal_cluster": 760,
+      "question": "O cluster ATUAL eh de COMPRA com volume 17.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 17.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 17.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 3.2K (< 17.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 769,
+      "reveal_cluster": 770,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.3K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.9K (< 9.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 794,
+      "reveal_cluster": 795,
+      "question": "O cluster ATUAL eh de COMPRA com volume 23.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 23.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 23.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.0K (< 23.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 797,
+      "reveal_cluster": 798,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.0K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 19.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 19.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.9K (< 19.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 815,
+      "reveal_cluster": 816,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 19.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 19.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 5.6K (< 19.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 821,
+      "reveal_cluster": 822,
+      "question": "O cluster ATUAL eh de COMPRA com volume 58.7K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 58.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 58.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.9K (< 58.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 825,
+      "reveal_cluster": 826,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 2.0K (< 6.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 841,
+      "reveal_cluster": 842,
+      "question": "O cluster ATUAL eh de COMPRA com volume 35.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 35.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 35.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 10.3K (< 35.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 843,
+      "reveal_cluster": 844,
+      "question": "O cluster ATUAL eh de COMPRA com volume 21.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 21.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 21.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 6.9K (< 21.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 847,
+      "reveal_cluster": 848,
+      "question": "O cluster ATUAL eh de COMPRA com volume 22.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 22.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 22.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 9.9K (< 22.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 865,
+      "reveal_cluster": 866,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 12.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 12.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.5K (< 12.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 867,
+      "reveal_cluster": 868,
+      "question": "O cluster ATUAL eh de COMPRA com volume 25.1K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 25.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 25.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 17.1K (< 25.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 890,
+      "reveal_cluster": 891,
+      "question": "O cluster ATUAL eh de COMPRA com volume 94.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 94.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 94.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 13.4K (< 94.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 900,
+      "reveal_cluster": 901,
+      "question": "O cluster ATUAL eh de COMPRA com volume 23.5K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 23.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 23.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 19.1K (< 23.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 910,
+      "reveal_cluster": 911,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4216.2K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4216.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4216.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 4.5K (< 4216.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 912,
+      "reveal_cluster": 913,
+      "question": "O cluster ATUAL eh de COMPRA com volume 45.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 45.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 45.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 7.5K (< 45.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 914,
+      "reveal_cluster": 915,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.9K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 18.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 18.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 14.4K (< 18.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 915,
+      "reveal_cluster": 916,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 14.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 14.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 8.4K (< 14.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 922,
+      "reveal_cluster": 923,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.6K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 11.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 11.1K (< 11.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 935,
+      "reveal_cluster": 936,
+      "question": "O cluster ATUAL eh de COMPRA com volume 20.4K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 20.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 20.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 9.2K (< 20.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 938,
+      "reveal_cluster": 939,
+      "question": "O cluster ATUAL eh de COMPRA com volume 62.8K. Para formar uma Ausencia de Compra (AC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "AC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 62.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EC (Excesso), nao AC. AC tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 62.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume menor forma AC. O cluster revelado tem volume 12.4K (< 62.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AC exige direcao de compra nos dois clusters."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

@@ -1,0 +1,263 @@
+{
+  "id": "quiz_quebra_fundo",
+  "title": "Quiz: Quebra de um Cluster no Fundo",
+  "mode": "quiz",
+  "quiz_type": "quebra_fundo",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Quebra de um Cluster no Fundo e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 8 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 43,
+      "reveal_cluster": 44,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 9.1K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 65% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 64,
+      "reveal_cluster": 65,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 18.4K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 44% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 164,
+      "reveal_cluster": 165,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 8.0K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 100% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 266,
+      "reveal_cluster": 267,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 4.8K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 100% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 619,
+      "reveal_cluster": 620,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 5.7K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 82% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 670,
+      "reveal_cluster": 671,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 25.0K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 55% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 779,
+      "reveal_cluster": 780,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 9.1K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 36% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    },
+    {
+      "at_cluster": 883,
+      "reveal_cluster": 884,
+      "question": "Vimos 3 vendas consecutivas, a ultima (cluster ATUAL) com volume 10.9K (maior que a anterior = EV). Para fechar uma Quebra de um Cluster no Fundo, o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra com a POC no terco do MEIO ou de CIMA",
+          "correct": true,
+          "explain_correct": "No cluster revelado a POC ficou em 64% do range da base — no terco medio/cima, confirmando absorcao real dos compradores. Quebra Fundo completa."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com a POC no terco de BAIXO",
+          "correct": false,
+          "explain_wrong": "POC no terco baixo nao caracterizaria absorcao. A regra exige POC no meio ou cima."
+        },
+        {
+          "id": "c",
+          "text": "Mais um Cluster de Venda (4a venda consecutiva)",
+          "correct": false,
+          "explain_wrong": "O 4o cluster precisa ser COMPRA pra quebrar a tendencia vendedora."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio inferior longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao faz parte da regra. Importa direcao (compra) e POC (terco medio/cima)."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

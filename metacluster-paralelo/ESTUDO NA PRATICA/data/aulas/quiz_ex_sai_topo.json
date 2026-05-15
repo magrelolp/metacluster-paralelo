@@ -1,0 +1,883 @@
+{
+  "id": "quiz_ex_sai_topo",
+  "title": "Quiz: Excesso que Sai no Topo (EX.SAI Topo)",
+  "mode": "quiz",
+  "quiz_type": "ex_sai_topo",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Excesso que Sai no Topo (EX.SAI Topo) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 28 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 22,
+      "reveal_cluster": 23,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.8K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.8K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 5.8K (> 4.8K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 4.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 38,
+      "reveal_cluster": 39,
+      "question": "O cluster ATUAL eh de COMPRA com volume 35.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 35.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 54.8K (> 35.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 35.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 44,
+      "reveal_cluster": 45,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.8K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 14.8K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 15.8K (> 14.8K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 14.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 56,
+      "reveal_cluster": 57,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.3K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 8.3K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 18.8K (> 8.3K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 8.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 60,
+      "reveal_cluster": 61,
+      "question": "O cluster ATUAL eh de COMPRA com volume 34.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 34.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 43.5K (> 34.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 34.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 111,
+      "reveal_cluster": 112,
+      "question": "O cluster ATUAL eh de COMPRA com volume 26.9K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 26.9K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 30.0K (> 26.9K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 26.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 125,
+      "reveal_cluster": 126,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 1.8K (> 1.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 140,
+      "reveal_cluster": 141,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.8K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 1.9K (> 1.8K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 155,
+      "reveal_cluster": 156,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.8K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.8K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 29.7K (> 3.8K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 246,
+      "reveal_cluster": 247,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.6K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 9.6K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 9.7K (> 9.6K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 9.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 254,
+      "reveal_cluster": 255,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.2K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 8.2K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 14.3K (> 8.2K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 262,
+      "reveal_cluster": 263,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.2K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 7.2K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 10.0K (> 7.2K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 7.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 320,
+      "reveal_cluster": 321,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.2K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 10.2K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 12.8K (> 10.2K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 10.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 358,
+      "reveal_cluster": 359,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 1.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 58.5K (> 1.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 605,
+      "reveal_cluster": 606,
+      "question": "O cluster ATUAL eh de COMPRA com volume 24.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 24.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 59.7K (> 24.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 24.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 610,
+      "reveal_cluster": 611,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.4K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 2.4K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 6.4K (> 2.4K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 673,
+      "reveal_cluster": 674,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.8K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 2.8K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 3.0K (> 2.8K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 683,
+      "reveal_cluster": 684,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.3K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 20.4K (> 4.3K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 701,
+      "reveal_cluster": 702,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.4K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 6.4K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 15.1K (> 6.4K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 6.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 721,
+      "reveal_cluster": 722,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.9K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.9K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 5.7K (> 3.9K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 3.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 747,
+      "reveal_cluster": 748,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.7K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.7K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 6.8K (> 5.7K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 752,
+      "reveal_cluster": 753,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.9K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 10.9K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 14.8K (> 10.9K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 10.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 781,
+      "reveal_cluster": 782,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.2K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 8.2K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 17.4K (> 8.2K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 808,
+      "reveal_cluster": 809,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.3K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 17.2K (> 4.3K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 816,
+      "reveal_cluster": 817,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.6K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 5.6K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 11.3K (> 5.6K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 5.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 830,
+      "reveal_cluster": 831,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.4K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 3.4K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 18.5K (> 3.4K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 3.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 835,
+      "reveal_cluster": 836,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.9K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 4.9K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 20.6K (> 4.9K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 4.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 878,
+      "reveal_cluster": 879,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.9K. Estamos analisando um possivel Excesso que Sai no Topo (EX.SAI Topo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MAIOR que 10.9K (PICO da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Topo e a compra com volume maior (EC). O cluster revelado tem volume 29.7K (> 10.9K). Faltam 2 vendas pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Topo comeca com 2 COMPRAS (a 2a com volume maior). A venda vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Compra com volume MENOR que 10.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AC, nao a 2a compra de um EX.SAI Topo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com POC na parte de cima",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Topo a 2a posicao e de COMPRA com volume maior."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

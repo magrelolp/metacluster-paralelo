@@ -1,0 +1,393 @@
+{
+    "id": "demo_intro",
+    "title": "Introducao: o que e um cluster?",
+    "subtitle": "Construa um cluster passo a passo",
+    "symbol": "XAUUSDm",
+    "price_step": 0.150,
+    "mode": "formation",
+    "clusters": [],
+    "entries": [],
+    "pauses": [],
+    "quizzes": [],
+    "formation": {
+        "buy": {
+            "t": "2026-04-10 14:00:00",
+            "open": 4350.00,
+            "close": 4351.20,
+            "high": 4351.20,
+            "low": 4349.85,
+            "poc": 4350.60,
+            "delta": 640,
+            "ask": 1310,
+            "bid": 670,
+            "count": 1980,
+            "levels": [
+                {"p": 4349.85, "ask": 25,  "bid": 70},
+                {"p": 4350.00, "ask": 55,  "bid": 45},
+                {"p": 4350.15, "ask": 90,  "bid": 55},
+                {"p": 4350.30, "ask": 120, "bid": 130},
+                {"p": 4350.45, "ask": 175, "bid": 80},
+                {"p": 4350.60, "ask": 240, "bid": 80},
+                {"p": 4350.75, "ask": 210, "bid": 60},
+                {"p": 4350.90, "ask": 170, "bid": 55},
+                {"p": 4351.05, "ask": 130, "bid": 50},
+                {"p": 4351.20, "ask": 95,  "bid": 45}
+            ]
+        },
+        "sell": {
+            "t": "2026-04-10 14:01:00",
+            "open": 4351.20,
+            "close": 4350.15,
+            "high": 4351.50,
+            "low": 4350.15,
+            "poc": 4350.90,
+            "delta": -580,
+            "ask": 555,
+            "bid": 1135,
+            "count": 1690,
+            "levels": [
+                {"p": 4350.15, "ask": 25, "bid": 60},
+                {"p": 4350.30, "ask": 50, "bid": 40},
+                {"p": 4350.45, "ask": 45, "bid": 95},
+                {"p": 4350.60, "ask": 50, "bid": 130},
+                {"p": 4350.75, "ask": 55, "bid": 170},
+                {"p": 4350.90, "ask": 65, "bid": 200},
+                {"p": 4351.05, "ask": 55, "bid": 180},
+                {"p": 4351.20, "ask": 50, "bid": 140},
+                {"p": 4351.35, "ask": 85, "bid": 75},
+                {"p": 4351.50, "ask": 75, "bid": 45}
+            ]
+        }
+    },
+    "steps": [
+        {
+            "stage": "intro",
+            "narration": {
+                "title": "O que e um cluster?",
+                "body": "Um cluster e um agrupamento de negociacoes que acontecem em uma faixa de tempo ate completar certo volume. Ele mostra, em vez de so o preco, QUANTO e EM QUE PRECO o mercado negociou. Aperte o proximo para comecar a construir um juntos."
+            }
+        },
+        {
+            "stage": "intro",
+            "narration": {
+                "title": "Vamos construir um cluster de COMPRA",
+                "body": "Primeiro aparece o CORPO do cluster: um retangulo entre a ABERTURA (primeiro preco) e o FECHAMENTO (ultimo preco). Fora desse retangulo, o preco tambem andou - mas sera representado pelos PAVIOS que vamos ver depois."
+            }
+        },
+        {
+            "stage": "frame",
+            "cluster": "buy",
+            "reveal": ["frame"],
+            "narration": {
+                "title": "O corpo (body)",
+                "body": "Este retangulo tracejado e o CORPO do cluster. Borda superior = FECHAMENTO (4351.20). Borda inferior = ABERTURA (4350.00). Close > open indica ja de cara que a formacao foi compradora. Note: fechamento = maxima = sem pavio em cima."
+            },
+            "arrow": {"target": "frame", "short": "CORPO: da abertura ao fechamento"}
+        },
+        {
+            "stage": "body",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "hint_open", "hint_close"],
+            "narration": {
+                "title": "Abertura e fechamento marcados",
+                "body": "As linhas amarelas tracejadas marcam os dois precos-chave. ABERTURA 4350.00 (embaixo). FECHAMENTO 4351.20 (em cima, coincide com a maxima). O espaco entre elas e o CORPO do cluster - onde a maior parte do volume costuma se concentrar."
+            },
+            "arrows": [
+                {"target": "open", "short": "ABERTURA 4350.00", "side": "right"},
+                {"target": "close", "short": "FECHAMENTO 4351.20", "side": "right"}
+            ]
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_breakdown"],
+            "focus_level": 0,
+            "narration": {
+                "title": "O primeiro nivel",
+                "body": "Aparece o primeiro nivel no preco 4349.85. Note: ele esta ABAIXO do corpo (regiao do pavio inferior). O numero dentro da barra e o VOLUME TOTAL: 95 negocios. ASK=25 (comprador agressor), BID=70 (vendedor agressor). BID > ASK -> barra VERMELHA."
+            },
+            "arrow": {"target": "level_0", "short": "BID > ASK -> VERMELHO"}
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_breakdown"],
+            "focus_level": 1,
+            "narration": {
+                "title": "Segundo nivel: ASK vence BID",
+                "body": "Agora em 4350.00 (preco da ABERTURA). ASK=55, BID=45. ASK > BID -> barra AZUL. Cada nivel tem cor independente baseada em quem venceu AQUELE preco especifico - ignora a cor do cluster inteiro."
+            },
+            "arrow": {"target": "level_1", "short": "ASK > BID -> AZUL"}
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2"],
+            "narration": {
+                "title": "Niveis se empilham",
+                "body": "Com 4350.15 (ASK 85, BID 50), observa como o AZUL fica mais forte - mais compradores agressivos. A largura da barra e proporcional ao volume total daquele nivel em relacao ao nivel mais cheio."
+            }
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_breakdown"],
+            "focus_level": 3,
+            "narration": {
+                "title": "Surpresa: um nivel VERMELHO no meio",
+                "body": "4350.30 tem 250 de total mas e VERMELHO (BID 130 > ASK 120). Vendedores tentaram reagir aqui - mas foram vencidos logo depois. E comum ter niveis da cor OPOSTA no meio de um cluster: mostra as fases da briga."
+            },
+            "arrow": {"target": "level_3", "short": "VERMELHO dentro do cluster verde"}
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4"],
+            "narration": {
+                "title": "Compradores retomam",
+                "body": "4350.45 acumula 255 de total (ASK 175, BID 80) - VOLTOU AO AZUL. Depois da reacao vendedora no nivel anterior, compradores retomam o controle. Cada nivel e uma foto da batalha entre ASK e BID NAQUELE preco."
+            }
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5"],
+            "narration": {
+                "title": "O pico de volume",
+                "body": "4350.60 tem 320 - o MAIOR volume total de todos os niveis. Guarde este preco: e forte candidato a POC do cluster."
+            },
+            "arrow": {"target": "level_5", "short": "MAIOR VOLUME = 320"}
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6"],
+            "narration": {
+                "title": "Continuando pra cima",
+                "body": "4350.75 tem 270. Ainda muita compra, mas ja caindo um pouco em relacao ao pico. Isso e normal - o pico costuma ser no meio da disputa, nao no extremo."
+            }
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6", "level_7"],
+            "narration": {
+                "title": "Mais um nivel azul forte",
+                "body": "4350.90 com 225 negocios (170 ask, 55 bid). Dominancia compradora continua. O preco vai seguir subindo em direcao ao fechamento."
+            }
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6", "level_7", "level_8"],
+            "narration": {
+                "title": "Preco sobe mais um pouco",
+                "body": "4351.05 com 180 negocios. Quase no fechamento. O volume vai diminuindo na parte superior do corpo - o movimento esta perdendo forca conforme se aproxima do topo."
+            },
+            "arrow": {"target": "level_8", "short": "perto do fechamento"}
+        },
+        {
+            "stage": "level",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6", "level_7", "level_8", "level_9"],
+            "narration": {
+                "title": "Ultimo nivel = FECHAMENTO = MAXIMA",
+                "body": "4351.20 acumula 140 negocios e e o FECHAMENTO. Como close = maxima, o cluster fechou BEM NO TOPO - forca compradora maxima, sem sinal de retracao no topo. Por isso nao existe pavio superior."
+            },
+            "arrow": {"target": "close", "short": "FECHAMENTO = MAXIMA (sem pavio)", "side": "right"}
+        },
+        {
+            "stage": "poc",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "levels_all", "poc"],
+            "narration": {
+                "title": "A POC (Point of Control)",
+                "body": "O nivel com MAIOR volume total (aquele 320 em 4350.60) ganha uma borda destacada: e a POC. Ela representa o 'preco de maior disputa' do cluster e costuma virar referencia de suporte/resistencia no futuro."
+            },
+            "arrow": {"target": "poc", "short": "POC: preco mais disputado"}
+        },
+        {
+            "stage": "wick",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick"],
+            "narration": {
+                "title": "Pavio INFERIOR (so embaixo)",
+                "body": "Em cluster de COMPRA, o pavio so aparece EMBAIXO - quando o preco DIPOU brevemente antes de subir. Da abertura (4350.00) ate a minima (4349.85). Nao ha pavio superior porque o fechamento = maxima (cluster fechou no topo, sem retracao)."
+            },
+            "arrow": {"target": "wick_bottom", "short": "PAVIO embaixo: preco dipou"}
+        },
+        {
+            "stage": "delta_bar",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar"],
+            "narration": {
+                "title": "A barra de DELTA (vertical)",
+                "body": "DELTA = ASK total - BID total. Aqui: 1310 - 670 = +640. A barra cresce verticalmente de baixo pra cima, azul porque delta > 0. No Oraculo cada cluster tem uma barra dessa logo abaixo do grafico. Quanto mais alta, maior o desequilibrio."
+            },
+            "arrow": {"target": "delta_bar", "short": "DELTA = +640 (azul)"}
+        },
+        {
+            "stage": "volume_bars",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar", "volume_bars"],
+            "narration": {
+                "title": "As barras de VOLUME (ASK + BID)",
+                "body": "Duas barras verticais lado a lado: ASK (azul, 1310) a esquerda, BID (rosa, 670) a direita. A azul e muito maior - mostra visualmente a dominancia compradora. No Oraculo essas duas barras aparecem abaixo da barra de delta, uma para cada cluster."
+            },
+            "arrows": [
+                {"target": "volume_ask", "short": "ASK = 1310"},
+                {"target": "volume_bid", "short": "BID = 670", "side": "right"}
+            ]
+        },
+        {
+            "stage": "summary",
+            "cluster": "buy",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar", "volume_bars", "summary"],
+            "narration": {
+                "title": "Cluster de COMPRA completo",
+                "body": "Maioria azul + UM vermelho no meio, delta +640, close > open, cluster VERDE. Cluster de compra tipico: compradores agrediram muito mais que vendedores e o preco subiu. Use zoom V (lateral direita) e zoom H (barra branca inferior) pra inspecionar melhor."
+            }
+        },
+        {
+            "stage": "transition",
+            "narration": {
+                "title": "Agora, um cluster de VENDA",
+                "body": "Vamos ver o oposto: um cluster onde os VENDEDORES dominaram. A logica e a mesma, so que espelhada: bid > ask na maioria dos niveis, close < open, delta negativo."
+            }
+        },
+        {
+            "stage": "frame",
+            "cluster": "sell",
+            "reveal": ["frame"],
+            "narration": {
+                "title": "Novo corpo (agora rosa)",
+                "body": "O retangulo aparece com borda ROSA - e um cluster de VENDA. Corpo entre abertura (4351.20) e fechamento (4350.15). Como close < open, close fica embaixo. Note: fechamento = minima = sem pavio embaixo."
+            },
+            "arrow": {"target": "frame", "short": "CORPO de venda (rosa)"}
+        },
+        {
+            "stage": "body",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "hint_open", "hint_close"],
+            "narration": {
+                "title": "Abertura em cima, fechamento embaixo",
+                "body": "Abertura 4351.20 EM CIMA, fechamento 4350.15 EMBAIXO (coincide com a minima). Sinal visual instantaneo de cluster vendedor: preco fechou no fundo, sem defesa compradora no final."
+            },
+            "arrows": [
+                {"target": "open", "short": "ABERTURA 4351.20", "side": "right"},
+                {"target": "close", "short": "FECHAMENTO 4350.15", "side": "right"}
+            ]
+        },
+        {
+            "stage": "level",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "level_0", "level_breakdown"],
+            "focus_level": 0,
+            "narration": {
+                "title": "Primeiro nivel (wick inferior)",
+                "body": "4350.15 e o FECHAMENTO = MINIMA (primeiro nivel = fundo do cluster). 85 negocios: ASK 25, BID 60. BID > ASK -> VERMELHO. Vendedores dominaram ate o ultimo nivel, nem compradores conseguiram defender."
+            },
+            "arrow": {"target": "level_0", "short": "BID > ASK -> VERMELHO"}
+        },
+        {
+            "stage": "level",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_breakdown"],
+            "focus_level": 1,
+            "narration": {
+                "title": "Um AZUL no meio da venda",
+                "body": "Niveis 0, 2 e 3 sao vermelhos. Mas o nivel 1 (4350.30 = logo acima do fechamento) inverteu: ASK 50 > BID 40 -> AZUL. Compradores tentaram defender um pouco antes do close - mas os vendedores bateram a defesa e levaram o preco ate a minima."
+            },
+            "arrow": {"target": "level_1", "short": "AZUL dentro do cluster rosa"}
+        },
+        {
+            "stage": "level",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5"],
+            "narration": {
+                "title": "POC sendo formada",
+                "body": "4350.90 com 265 de total (BID 200, ASK 65). Preco onde os vendedores mais agrediram - candidato a POC deste cluster de venda."
+            },
+            "arrow": {"target": "level_5", "short": "MAIOR VOLUME = 265"}
+        },
+        {
+            "stage": "level",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6", "level_7"],
+            "narration": {
+                "title": "Niveis superiores",
+                "body": "Acima da POC, volumes vao caindo. 4351.05 com 235 (180 bid vs 55 ask). 4351.20 (preco da ABERTURA) ainda tem 190 (140 bid vs 50 ask). Vendedores dominaram toda a parte de cima do corpo."
+            }
+        },
+        {
+            "stage": "level",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "level_0", "level_1", "level_2", "level_3", "level_4", "level_5", "level_6", "level_7", "level_8", "level_9", "level_breakdown"],
+            "focus_level": 9,
+            "narration": {
+                "title": "Surpresa no topo!",
+                "body": "4351.35 inverteu primeiro: ASK 85, BID 75 -> AZUL (160). E no topo 4351.50 tambem: ASK 75, BID 45 -> AZUL (120). DOIS niveis azuis seguidos no pavio superior: compradores tentaram empurrar pra cima mas nao sustentaram."
+            },
+            "arrow": {"target": "level_9", "short": "2 niveis AZUIS no pavio"}
+        },
+        {
+            "stage": "poc",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "levels_all", "poc"],
+            "narration": {
+                "title": "POC do cluster de venda",
+                "body": "4350.90 confirmada como POC (265 negocios). Mesmo conceito: maior volume total. Aqui ela esta na parte superior do corpo - regiao onde vendedores agiram com mais forca."
+            },
+            "arrow": {"target": "poc", "short": "POC: 4350.90"}
+        },
+        {
+            "stage": "wick",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick"],
+            "narration": {
+                "title": "Pavios FORA do corpo",
+                "body": "Em cluster de VENDA, o pavio so aparece EM CIMA - quando o preco subiu brevemente antes de cair. Da abertura (4351.20) ate a maxima (4351.50). Nao ha pavio embaixo porque o fechamento = minima (cluster fechou no fundo, sem retracao)."
+            },
+            "arrow": {"target": "wick_top", "short": "PAVIO em cima: preco subiu e voltou"}
+        },
+        {
+            "stage": "delta_bar",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar"],
+            "narration": {
+                "title": "Barra de delta NEGATIVO",
+                "body": "ASK 555 - BID 1135 = -580. Delta negativo -> barra ROSA. A altura representa a magnitude do desequilibrio vendedor."
+            },
+            "arrow": {"target": "delta_bar", "short": "DELTA = -580 (rosa)"}
+        },
+        {
+            "stage": "volume_bars",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar", "volume_bars"],
+            "narration": {
+                "title": "Volume espelhado",
+                "body": "Agora a barra BID (1135) esta muito maior que a ASK (555). Compare com o cluster anterior: la a barra ASK dominava; aqui, a BID domina."
+            },
+            "arrows": [
+                {"target": "volume_ask", "short": "ASK = 555"},
+                {"target": "volume_bid", "short": "BID = 1135", "side": "right"}
+            ]
+        },
+        {
+            "stage": "summary",
+            "cluster": "sell",
+            "reveal": ["frame", "body", "levels_all", "poc", "wick", "frame_solid", "delta_bar", "volume_bars", "summary"],
+            "narration": {
+                "title": "Cluster de VENDA completo",
+                "body": "Maioria vermelha + DOIS azuis no pavio e UM no fechamento, delta -580, close < open, cluster ROSA. Niveis azuis sao tentativas de reacao dos compradores que nao sustentaram. Esses dois clusters sao os BLOCOS de construcao de tudo que vira nas proximas aulas."
+            }
+        },
+        {
+            "stage": "outro",
+            "narration": {
+                "title": "Voce ja sabe ler um cluster!",
+                "body": "CORES = quem venceu em cada nivel (azul=ask, vermelho=bid). LARGURA = volume relativo. POC = nivel mais disputado. PAVIO = extremos onde o preco chegou mas voltou. Nas proximas aulas vamos combinar varios clusters para achar entradas (EX.SAI Topo, retracao, etc)."
+            }
+        }
+    ]
+}

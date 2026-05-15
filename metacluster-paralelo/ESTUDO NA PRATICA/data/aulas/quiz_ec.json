@@ -1,0 +1,3332 @@
+{
+  "id": "quiz_ec",
+  "title": "Quiz: Excesso de Compra (EC)",
+  "mode": "quiz",
+  "quiz_type": "ec",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Excesso de Compra (EC) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 107 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 20,
+      "reveal_cluster": 21,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 17.9K (> 4.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 22,
+      "reveal_cluster": 23,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.8K (> 4.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 27,
+      "reveal_cluster": 28,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 12.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 75.4K (> 12.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 12.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 32,
+      "reveal_cluster": 33,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 19.8K (> 3.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 37,
+      "reveal_cluster": 38,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 35.7K (> 4.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 38,
+      "reveal_cluster": 39,
+      "question": "O cluster ATUAL eh de COMPRA com volume 35.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 35.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 54.8K (> 35.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 35.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 44,
+      "reveal_cluster": 45,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 14.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 15.8K (> 14.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 14.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 50,
+      "reveal_cluster": 51,
+      "question": "O cluster ATUAL eh de COMPRA com volume 15.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 15.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 22.7K (> 15.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 15.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 56,
+      "reveal_cluster": 57,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 8.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.8K (> 8.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 8.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 60,
+      "reveal_cluster": 61,
+      "question": "O cluster ATUAL eh de COMPRA com volume 34.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 34.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 43.5K (> 34.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 34.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 69,
+      "reveal_cluster": 70,
+      "question": "O cluster ATUAL eh de COMPRA com volume 23.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 23.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 90.6K (> 23.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 23.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 105,
+      "reveal_cluster": 106,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 10.8K (> 4.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 106,
+      "reveal_cluster": 107,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 14.9K (> 10.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 110,
+      "reveal_cluster": 111,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 26.9K (> 6.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 111,
+      "reveal_cluster": 112,
+      "question": "O cluster ATUAL eh de COMPRA com volume 26.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 26.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 30.0K (> 26.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 26.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 125,
+      "reveal_cluster": 126,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 1.8K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 136,
+      "reveal_cluster": 137,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 10.3K (> 5.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 140,
+      "reveal_cluster": 141,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 1.9K (> 1.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 149,
+      "reveal_cluster": 150,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 1.5K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 150,
+      "reveal_cluster": 151,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 1.5K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 151,
+      "reveal_cluster": 152,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 1.9K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 152,
+      "reveal_cluster": 153,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 22.7K (> 1.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 153,
+      "reveal_cluster": 154,
+      "question": "O cluster ATUAL eh de COMPRA com volume 22.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 22.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 37.2K (> 22.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 22.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 155,
+      "reveal_cluster": 156,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 29.7K (> 3.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 168,
+      "reveal_cluster": 169,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 4.0K (> 3.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 185,
+      "reveal_cluster": 186,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.3K (> 4.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 203,
+      "reveal_cluster": 204,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 6.9K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 205,
+      "reveal_cluster": 206,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 3.3K (> 1.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 207,
+      "reveal_cluster": 208,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 7.9K (> 1.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 246,
+      "reveal_cluster": 247,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 9.7K (> 9.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 254,
+      "reveal_cluster": 255,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 8.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 14.3K (> 8.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 262,
+      "reveal_cluster": 263,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 10.0K (> 7.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 267,
+      "reveal_cluster": 268,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 7.7K (> 2.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 314,
+      "reveal_cluster": 315,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 17.2K (> 4.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 320,
+      "reveal_cluster": 321,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 12.8K (> 10.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 341,
+      "reveal_cluster": 342,
+      "question": "O cluster ATUAL eh de COMPRA com volume 16.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 16.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 16.9K (> 16.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 16.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 355,
+      "reveal_cluster": 356,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.1K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 46.3K (> 5.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 358,
+      "reveal_cluster": 359,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 58.5K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 392,
+      "reveal_cluster": 393,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 32.3K (> 2.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 436,
+      "reveal_cluster": 437,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 78.3K (> 1.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 474,
+      "reveal_cluster": 475,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 8.5K (> 5.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 485,
+      "reveal_cluster": 486,
+      "question": "O cluster ATUAL eh de COMPRA com volume 37.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 37.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 78.2K (> 37.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 37.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 525,
+      "reveal_cluster": 526,
+      "question": "O cluster ATUAL eh de COMPRA com volume 44.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 44.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 65.9K (> 44.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 44.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 547,
+      "reveal_cluster": 548,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 14.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 125.8K (> 14.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 14.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 549,
+      "reveal_cluster": 550,
+      "question": "O cluster ATUAL eh de COMPRA com volume 16.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 16.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 41.3K (> 16.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 16.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 551,
+      "reveal_cluster": 552,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 25.3K (> 1.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 555,
+      "reveal_cluster": 556,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 7.6K (> 3.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 556,
+      "reveal_cluster": 557,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 19.5K (> 7.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 573,
+      "reveal_cluster": 574,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.1K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 6.7K (> 2.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 574,
+      "reveal_cluster": 575,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.0K (> 6.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 575,
+      "reveal_cluster": 576,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 18.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 42.5K (> 18.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 18.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 587,
+      "reveal_cluster": 588,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 3.3K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 588,
+      "reveal_cluster": 589,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.2K (> 3.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 593,
+      "reveal_cluster": 594,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 39.0K (> 1.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 605,
+      "reveal_cluster": 606,
+      "question": "O cluster ATUAL eh de COMPRA com volume 24.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 24.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 59.7K (> 24.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 24.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 610,
+      "reveal_cluster": 611,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 6.4K (> 2.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 626,
+      "reveal_cluster": 627,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 4.5K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 662,
+      "reveal_cluster": 663,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 14.4K (> 6.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 664,
+      "reveal_cluster": 665,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.7K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 673,
+      "reveal_cluster": 674,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 3.0K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 677,
+      "reveal_cluster": 678,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 28.7K (> 6.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 679,
+      "reveal_cluster": 680,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 7.2K (> 2.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 680,
+      "reveal_cluster": 681,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 9.4K (> 7.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 681,
+      "reveal_cluster": 682,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 12.6K (> 9.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 683,
+      "reveal_cluster": 684,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 20.4K (> 4.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 693,
+      "reveal_cluster": 694,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.2K (> 3.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 694,
+      "reveal_cluster": 695,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 43.0K (> 5.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 699,
+      "reveal_cluster": 700,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 34.8K (> 10.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 701,
+      "reveal_cluster": 702,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 15.1K (> 6.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 710,
+      "reveal_cluster": 711,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 22.0K (> 3.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 715,
+      "reveal_cluster": 716,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 13.6K (> 2.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 716,
+      "reveal_cluster": 717,
+      "question": "O cluster ATUAL eh de COMPRA com volume 13.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 13.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.2K (> 13.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 13.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 721,
+      "reveal_cluster": 722,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.7K (> 3.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 733,
+      "reveal_cluster": 734,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 13.6K (> 4.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 747,
+      "reveal_cluster": 748,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 6.8K (> 5.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 751,
+      "reveal_cluster": 752,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 10.9K (> 4.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 752,
+      "reveal_cluster": 753,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 14.8K (> 10.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 768,
+      "reveal_cluster": 769,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 9.3K (> 4.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 780,
+      "reveal_cluster": 781,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 8.2K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 781,
+      "reveal_cluster": 782,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.2K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 8.2K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 17.4K (> 8.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 793,
+      "reveal_cluster": 794,
+      "question": "O cluster ATUAL eh de COMPRA com volume 15.1K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 15.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 23.6K (> 15.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 15.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 795,
+      "reveal_cluster": 796,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 5.5K (> 4.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 796,
+      "reveal_cluster": 797,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 19.0K (> 5.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 798,
+      "reveal_cluster": 799,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 2.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 15.1K (> 2.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 2.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 808,
+      "reveal_cluster": 809,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 17.2K (> 4.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 814,
+      "reveal_cluster": 815,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 19.5K (> 6.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 816,
+      "reveal_cluster": 817,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.6K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.6K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 11.3K (> 5.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 820,
+      "reveal_cluster": 821,
+      "question": "O cluster ATUAL eh de COMPRA com volume 18.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 18.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 58.7K (> 18.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 18.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 822,
+      "reveal_cluster": 823,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 22.2K (> 6.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 830,
+      "reveal_cluster": 831,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 3.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.5K (> 3.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 3.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 835,
+      "reveal_cluster": 836,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 20.6K (> 4.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 840,
+      "reveal_cluster": 841,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 35.1K (> 5.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 842,
+      "reveal_cluster": 843,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.3K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.3K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 21.9K (> 10.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 844,
+      "reveal_cluster": 845,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 20.4K (> 6.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 848,
+      "reveal_cluster": 849,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 9.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.7K (> 9.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 9.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 866,
+      "reveal_cluster": 867,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 25.1K (> 4.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 877,
+      "reveal_cluster": 878,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 10.9K (> 10.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 878,
+      "reveal_cluster": 879,
+      "question": "O cluster ATUAL eh de COMPRA com volume 10.9K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 10.9K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 29.7K (> 10.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 10.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 884,
+      "reveal_cluster": 885,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.8K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 6.8K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 12.0K (> 6.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 6.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 889,
+      "reveal_cluster": 890,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 94.4K (> 5.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 891,
+      "reveal_cluster": 892,
+      "question": "O cluster ATUAL eh de COMPRA com volume 13.4K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 13.4K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 16.9K (> 13.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 13.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 896,
+      "reveal_cluster": 897,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.7K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.7K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 17.0K (> 7.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 897,
+      "reveal_cluster": 898,
+      "question": "O cluster ATUAL eh de COMPRA com volume 17.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 17.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 25.3K (> 17.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 17.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 907,
+      "reveal_cluster": 908,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.0K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 19.0K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 49.3K (> 19.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 19.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 911,
+      "reveal_cluster": 912,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 45.8K (> 4.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 913,
+      "reveal_cluster": 914,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.5K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 7.5K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 18.9K (> 7.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 7.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    },
+    {
+      "at_cluster": 921,
+      "reveal_cluster": 922,
+      "question": "O cluster ATUAL eh de COMPRA com volume 5.1K. Para formar um Excesso de Compra (EC), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "EC sao 2 compras consecutivas. O proximo precisa ser compra."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume MAIOR que 5.1K",
+          "correct": true,
+          "explain_correct": "Compra + compra com volume maior forma EC. O cluster revelado tem volume 11.6K (> 5.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Compra com volume MENOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 compras = AC (Ausencia), nao EC."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Venda com pavio longo",
+          "correct": false,
+          "explain_wrong": "EC nao envolve vendas nem pavio. E sobre volume crescente entre 2 compras."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

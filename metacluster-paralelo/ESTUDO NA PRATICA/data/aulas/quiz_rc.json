@@ -1,0 +1,1231 @@
+{
+  "id": "quiz_rc",
+  "title": "Quiz: Regressao de Compra (R.C)",
+  "mode": "quiz",
+  "quiz_type": "rc",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Regressao de Compra (R.C) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 38 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 21,
+      "reveal_cluster": 23,
+      "question": "O cluster ATUAL eh de COMPRA com volume 17.9K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 17.9K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.8K (< 17.9K) — o vale. O proximo (em branco) tem volume 5.8K (> 4.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 17.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 22
+    },
+    {
+      "at_cluster": 31,
+      "reveal_cluster": 33,
+      "question": "O cluster ATUAL eh de COMPRA com volume 31.4K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 31.4K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.0K (< 31.4K) — o vale. O proximo (em branco) tem volume 19.8K (> 3.0K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 31.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 32
+    },
+    {
+      "at_cluster": 36,
+      "reveal_cluster": 38,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.1K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 12.1K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.9K (< 12.1K) — o vale. O proximo (em branco) tem volume 35.7K (> 4.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 12.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 37
+    },
+    {
+      "at_cluster": 49,
+      "reveal_cluster": 51,
+      "question": "O cluster ATUAL eh de COMPRA com volume 21.3K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 21.3K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 15.3K (< 21.3K) — o vale. O proximo (em branco) tem volume 22.7K (> 15.3K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 21.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 50
+    },
+    {
+      "at_cluster": 55,
+      "reveal_cluster": 57,
+      "question": "O cluster ATUAL eh de COMPRA com volume 41.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 41.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 8.3K (< 41.8K) — o vale. O proximo (em branco) tem volume 18.8K (> 8.3K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 41.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 56
+    },
+    {
+      "at_cluster": 109,
+      "reveal_cluster": 111,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4184.3K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 4184.3K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.7K (< 4184.3K) — o vale. O proximo (em branco) tem volume 26.9K (> 6.7K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 4184.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 110
+    },
+    {
+      "at_cluster": 139,
+      "reveal_cluster": 141,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.1K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 2.1K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.8K (< 2.1K) — o vale. O proximo (em branco) tem volume 1.9K (> 1.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 2.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 140
+    },
+    {
+      "at_cluster": 148,
+      "reveal_cluster": 150,
+      "question": "O cluster ATUAL eh de COMPRA com volume 1.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 1.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.5K (< 1.6K) — o vale. O proximo (em branco) tem volume 1.5K (> 1.5K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 1.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 149
+    },
+    {
+      "at_cluster": 154,
+      "reveal_cluster": 156,
+      "question": "O cluster ATUAL eh de COMPRA com volume 37.2K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 37.2K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.8K (< 37.2K) — o vale. O proximo (em branco) tem volume 29.7K (> 3.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 37.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 155
+    },
+    {
+      "at_cluster": 202,
+      "reveal_cluster": 204,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.4K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 4.4K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.7K (< 4.4K) — o vale. O proximo (em branco) tem volume 6.9K (> 1.7K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 4.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 203
+    },
+    {
+      "at_cluster": 204,
+      "reveal_cluster": 206,
+      "question": "O cluster ATUAL eh de COMPRA com volume 6.9K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 6.9K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.8K (< 6.9K) — o vale. O proximo (em branco) tem volume 3.3K (> 1.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 6.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 205
+    },
+    {
+      "at_cluster": 206,
+      "reveal_cluster": 208,
+      "question": "O cluster ATUAL eh de COMPRA com volume 3.3K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 3.3K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.8K (< 3.3K) — o vale. O proximo (em branco) tem volume 7.9K (> 1.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 207
+    },
+    {
+      "at_cluster": 253,
+      "reveal_cluster": 255,
+      "question": "O cluster ATUAL eh de COMPRA com volume 8.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 8.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 8.2K (< 8.6K) — o vale. O proximo (em branco) tem volume 14.3K (> 8.2K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 8.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 254
+    },
+    {
+      "at_cluster": 548,
+      "reveal_cluster": 550,
+      "question": "O cluster ATUAL eh de COMPRA com volume 125.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 125.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 16.9K (< 125.8K) — o vale. O proximo (em branco) tem volume 41.3K (> 16.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 125.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 549
+    },
+    {
+      "at_cluster": 550,
+      "reveal_cluster": 552,
+      "question": "O cluster ATUAL eh de COMPRA com volume 41.3K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 41.3K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.8K (< 41.3K) — o vale. O proximo (em branco) tem volume 25.3K (> 1.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 41.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 551
+    },
+    {
+      "at_cluster": 554,
+      "reveal_cluster": 556,
+      "question": "O cluster ATUAL eh de COMPRA com volume 7.7K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 7.7K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.8K (< 7.7K) — o vale. O proximo (em branco) tem volume 7.6K (> 3.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 7.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 555
+    },
+    {
+      "at_cluster": 586,
+      "reveal_cluster": 588,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 11.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.7K (< 11.8K) — o vale. O proximo (em branco) tem volume 3.3K (> 1.7K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 11.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 587
+    },
+    {
+      "at_cluster": 592,
+      "reveal_cluster": 594,
+      "question": "O cluster ATUAL eh de COMPRA com volume 9.4K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 9.4K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.8K (< 9.4K) — o vale. O proximo (em branco) tem volume 39.0K (> 1.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 593
+    },
+    {
+      "at_cluster": 625,
+      "reveal_cluster": 627,
+      "question": "O cluster ATUAL eh de COMPRA com volume 2.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 2.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 1.5K (< 2.6K) — o vale. O proximo (em branco) tem volume 4.5K (> 1.5K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 2.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 626
+    },
+    {
+      "at_cluster": 661,
+      "reveal_cluster": 663,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 14.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.6K (< 14.8K) — o vale. O proximo (em branco) tem volume 14.4K (> 6.6K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 14.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 662
+    },
+    {
+      "at_cluster": 663,
+      "reveal_cluster": 665,
+      "question": "O cluster ATUAL eh de COMPRA com volume 14.4K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 14.4K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 2.8K (< 14.4K) — o vale. O proximo (em branco) tem volume 5.7K (> 2.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 14.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 664
+    },
+    {
+      "at_cluster": 672,
+      "reveal_cluster": 674,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.2K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 4.2K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 2.8K (< 4.2K) — o vale. O proximo (em branco) tem volume 3.0K (> 2.8K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 4.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 673
+    },
+    {
+      "at_cluster": 678,
+      "reveal_cluster": 680,
+      "question": "O cluster ATUAL eh de COMPRA com volume 28.7K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 28.7K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 2.4K (< 28.7K) — o vale. O proximo (em branco) tem volume 7.2K (> 2.4K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 28.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 679
+    },
+    {
+      "at_cluster": 682,
+      "reveal_cluster": 684,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 12.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.3K (< 12.6K) — o vale. O proximo (em branco) tem volume 20.4K (> 4.3K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 12.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 683
+    },
+    {
+      "at_cluster": 692,
+      "reveal_cluster": 694,
+      "question": "O cluster ATUAL eh de COMPRA com volume 11.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 11.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.7K (< 11.6K) — o vale. O proximo (em branco) tem volume 5.2K (> 3.7K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 693
+    },
+    {
+      "at_cluster": 700,
+      "reveal_cluster": 702,
+      "question": "O cluster ATUAL eh de COMPRA com volume 34.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 34.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.4K (< 34.8K) — o vale. O proximo (em branco) tem volume 15.1K (> 6.4K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 34.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 701
+    },
+    {
+      "at_cluster": 720,
+      "reveal_cluster": 722,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4.1K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 4.1K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 3.9K (< 4.1K) — o vale. O proximo (em branco) tem volume 5.7K (> 3.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 721
+    },
+    {
+      "at_cluster": 794,
+      "reveal_cluster": 796,
+      "question": "O cluster ATUAL eh de COMPRA com volume 23.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 23.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.0K (< 23.6K) — o vale. O proximo (em branco) tem volume 5.5K (> 4.0K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 23.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 795
+    },
+    {
+      "at_cluster": 797,
+      "reveal_cluster": 799,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.0K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 19.0K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 2.9K (< 19.0K) — o vale. O proximo (em branco) tem volume 15.1K (> 2.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 19.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 798
+    },
+    {
+      "at_cluster": 815,
+      "reveal_cluster": 817,
+      "question": "O cluster ATUAL eh de COMPRA com volume 19.5K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 19.5K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 5.6K (< 19.5K) — o vale. O proximo (em branco) tem volume 11.3K (> 5.6K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 19.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 816
+    },
+    {
+      "at_cluster": 821,
+      "reveal_cluster": 823,
+      "question": "O cluster ATUAL eh de COMPRA com volume 58.7K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 58.7K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.9K (< 58.7K) — o vale. O proximo (em branco) tem volume 22.2K (> 6.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 58.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 822
+    },
+    {
+      "at_cluster": 841,
+      "reveal_cluster": 843,
+      "question": "O cluster ATUAL eh de COMPRA com volume 35.1K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 35.1K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 10.3K (< 35.1K) — o vale. O proximo (em branco) tem volume 21.9K (> 10.3K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 35.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 842
+    },
+    {
+      "at_cluster": 843,
+      "reveal_cluster": 845,
+      "question": "O cluster ATUAL eh de COMPRA com volume 21.9K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 21.9K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 6.9K (< 21.9K) — o vale. O proximo (em branco) tem volume 20.4K (> 6.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 21.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 844
+    },
+    {
+      "at_cluster": 847,
+      "reveal_cluster": 849,
+      "question": "O cluster ATUAL eh de COMPRA com volume 22.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 22.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 9.9K (< 22.8K) — o vale. O proximo (em branco) tem volume 18.7K (> 9.9K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 22.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 848
+    },
+    {
+      "at_cluster": 865,
+      "reveal_cluster": 867,
+      "question": "O cluster ATUAL eh de COMPRA com volume 12.6K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 12.6K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.5K (< 12.6K) — o vale. O proximo (em branco) tem volume 25.1K (> 4.5K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 12.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 866
+    },
+    {
+      "at_cluster": 890,
+      "reveal_cluster": 892,
+      "question": "O cluster ATUAL eh de COMPRA com volume 94.4K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 94.4K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 13.4K (< 94.4K) — o vale. O proximo (em branco) tem volume 16.9K (> 13.4K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 94.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 891
+    },
+    {
+      "at_cluster": 910,
+      "reveal_cluster": 912,
+      "question": "O cluster ATUAL eh de COMPRA com volume 4216.2K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 4216.2K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 4.5K (< 4216.2K) — o vale. O proximo (em branco) tem volume 45.8K (> 4.5K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 4216.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 911
+    },
+    {
+      "at_cluster": 912,
+      "reveal_cluster": 914,
+      "question": "O cluster ATUAL eh de COMPRA com volume 45.8K. Para que os dois proximos clusters formem uma Regressao de Compra (R.C), com o proximo sendo o VALE, o proximo cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Compra com volume MENOR que 45.8K (o vale)",
+          "correct": true,
+          "explain_correct": "O cluster destacado tem volume 7.5K (< 45.8K) — o vale. O proximo (em branco) tem volume 18.9K (> 7.5K), confirmando que o do meio eh mesmo o VALE de uma R.C."
+        },
+        {
+          "id": "b",
+          "text": "Uma Compra com volume MAIOR que 45.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior no meio = P.C (Progressao), nao R.C."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda",
+          "correct": false,
+          "explain_wrong": "R.C precisa de 3 compras consecutivas."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster com pavio longo",
+          "correct": false,
+          "explain_wrong": "Pavio nao define R.C. Importa o vale de volume no meio."
+        }
+      ],
+      "highlight_cluster": 913
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

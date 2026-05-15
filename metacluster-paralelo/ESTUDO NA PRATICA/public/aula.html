@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula | Faculdade Trader</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="viewer-page">
+    <header class="viewer-header">
+        <div>
+            <a href="/" class="back-link" id="back-link">&larr; Todas as aulas</a>
+            <div class="lesson-title" id="lesson-title">Carregando...</div>
+            <div class="lesson-subtitle" id="lesson-subtitle"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:16px;">
+            <div class="logo logo-dark">
+                <img src="/assets/logo.png" alt="Faculdade Trader" class="logo-img logo-img-sm">
+            </div>
+        </div>
+    </header>
+
+    <div class="viewer-main">
+        <div class="canvas-wrap">
+            <canvas id="chart"></canvas>
+            <button id="btn-fullscreen" class="btn-fullscreen"
+                    title="Expandir grafico (tela cheia)">
+                <span class="fs-icon-enter">&#x26F6;</span>
+                <span class="fs-icon-exit" style="display:none;">&#x2715;</span>
+            </button>
+            <button id="btn-minimap" class="btn-minimap"
+                    title="Mostrar/ocultar mini-mapa do dia">
+                &#x25A6;
+            </button>
+            <button id="btn-theme" class="btn-theme"
+                    title="Personalizar cores do grafico">
+                &#x1F3A8;
+            </button>
+            <button id="btn-crosshair" class="btn-crosshair"
+                    title="Ativar/desativar linha cruzada (crosshair)">
+                &#x271A;
+            </button>
+            <button id="btn-anchor-h" class="btn-anchor-h active"
+                    title="Ancora horizontal: mantem o cluster atual sempre visivel (auto-scroll)">
+                &#x2194;
+            </button>
+            <button id="btn-anchor-v" class="btn-anchor-v"
+                    title="Ancora vertical: mantem o cluster atual centralizado verticalmente">
+                &#x2195;
+            </button>
+            <button id="btn-profile" class="btn-profile"
+                    title="Perfis: salvar/carregar configuracao (cores + zoom + ancoras)">
+                &#128295;
+            </button>
+            <div id="ex-feedback-popup" class="ex-feedback-popup">
+                <button class="ex-popup-close" id="ex-popup-close"
+                        title="Fechar">&#x2715;</button>
+                <div class="ex-popup-body" id="ex-popup-body"></div>
+            </div>
+        </div>
+
+        <aside class="narration-panel" id="narration-panel">
+            <div>
+                <h2>Informacoes</h2>
+                <div class="no-selection" id="no-selection">
+                    <strong>Aula carregando...</strong>
+                    Aperte play para assistir ou clique em um cluster para ver os detalhes.
+                </div>
+                <div id="cluster-details" style="display:none;"></div>
+            </div>
+
+            <div id="narration-area"></div>
+            <div id="quiz-area"></div>
+        </aside>
+    </div>
+
+    <div class="player-bar">
+        <button id="btn-restart" title="Reiniciar">&#x21BA;</button>
+        <button id="btn-prev" title="Cluster anterior">&#x23EA;</button>
+        <button id="btn-play" class="primary" title="Play/Pause">&#9654;</button>
+        <button id="btn-next" title="Proximo cluster">&#x23E9;</button>
+        <div class="speed">
+            <button data-speed="0.5">0.5x</button>
+            <button data-speed="1" class="active">1x</button>
+            <button data-speed="2">2x</button>
+            <button data-speed="4">4x</button>
+        </div>
+        <div class="timeline">
+            <input type="range" id="timeline" min="0" max="100" value="0">
+            <span class="label" id="timeline-label">0 / 0</span>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="modal">
+        <div class="modal">
+            <h3 id="modal-title">Parabens!</h3>
+            <p id="modal-body"></p>
+            <button id="modal-close">Continuar</button>
+        </div>
+    </div>
+
+    <script src="/js/theme.js"></script>
+    <script src="/js/fancy_popup.js"></script>
+    <script src="/js/social.js"></script>
+    <script src="/js/profile_manager.js"></script>
+    <script src="/js/viewer.js"></script>
+    <script src="/js/quiz.js"></script>
+    <script src="/js/quiz_play.js"></script>
+    <script src="/js/exercise.js"></script>
+    <script src="/js/player.js"></script>
+    <script>
+        // Binds dos botoes que dependem dos modulos ja carregados
+        document.addEventListener('DOMContentLoaded', function() {
+            var bt = document.getElementById('btn-theme');
+            if (bt && window.Theme) {
+                bt.addEventListener('click', function() {
+                    window.Theme.openEditor();
+                });
+            }
+            var bp = document.getElementById('btn-profile');
+            if (bp && window.ProfileManager) {
+                bp.addEventListener('click', function() {
+                    window.ProfileManager.openManager();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pdb
+*.exp
+*.lib
+
+# Logs do uso pessoal
+entry_log.jsonl
+replay_log.jsonl
+boot.log
+*.log
+
+# Preferencias visuais (cada usuario tem as suas)
+visual_settings.json
+visual_settings_slot*.json
+
+# Cache de gamma local (gerado em runtime)
+gamma_cache/
+
+# Profiles (configs por slot)
+profiles/
+
+# IDE / editor
+.claude/settings.local.json
+*.code-workspace
+.idea/
+.vscode/
+
+# Analises temporarias
+analise_*.csv
+analise_*.html
+analise_*.txt
+
+# === ORACULO SETUP ===
+# Build artifacts (gerados pelo build_release.py)
+ORACULO SETUP/build/
+
+# DB com licencas reais (sensitivo — privado a cada deploy)
+ORACULO SETUP/server/license_db.sqlite
+ORACULO SETUP/server/license_db.sqlite-journal
+
+# CHAVE PRIVADA RSA — NUNCA COMMITAR (server-only secret)
+# Se vazou no git uma vez, rotacionar par de chaves obrigatorio.
+ORACULO SETUP/server/private_key.pem
+
+# Admin token gerado automaticamente
+ORACULO SETUP/server/admin_token.txt
+
+# Boot log do cliente (debug)
+ORACULO SETUP/boot.log
+
+# Cache de gamma do servidor (povoado pelo scheduler em runtime)
+# Comente se quiser commitar samples iniciais.
+ORACULO SETUP/server/gamma_cache/
+
+# Force-blocked marker (apenas pra teste local)
+ORACULO SETUP/FORCE_BLOCKED.txt
+
+# Arquivos do admin-view (gerados em runtime ao abrir MetaCluster do user)
+ORACULO SETUP/entry_log_admin.jsonl
+ORACULO SETUP/replay_log_admin.jsonl
+ORACULO SETUP/visual_settings_admin.json
+ORACULO SETUP/strategies_admin.json
+ORACULO SETUP/server/admin_view_*.log
+ORACULO SETUP/visual_settings_inspector.json
+
+# Imagem source do icone (nao precisa no git, ico/bmp gerados sim)
+ORACULO SETUP/icons/*.png
+ORACULO SETUP/icons/*.jpg

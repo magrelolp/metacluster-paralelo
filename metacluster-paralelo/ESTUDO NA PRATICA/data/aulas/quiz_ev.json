@@ -1,0 +1,3084 @@
+{
+  "id": "quiz_ev",
+  "title": "Quiz: Excesso de Venda (EV)",
+  "mode": "quiz",
+  "quiz_type": "ev",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Excesso de Venda (EV) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 99 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 16,
+      "reveal_cluster": 17,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 24.4K (> 4.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 17,
+      "reveal_cluster": 18,
+      "question": "O cluster ATUAL eh de VENDA com volume 24.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 24.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 46.6K (> 24.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 24.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 24,
+      "reveal_cluster": 25,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 11.1K (> 10.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 25,
+      "reveal_cluster": 26,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 12.8K (> 11.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 40,
+      "reveal_cluster": 41,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.9K (> 5.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 42,
+      "reveal_cluster": 43,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.1K (> 2.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 46,
+      "reveal_cluster": 47,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 28.0K (> 9.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 63,
+      "reveal_cluster": 64,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 18.4K (> 11.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 67,
+      "reveal_cluster": 68,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 8.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 10.2K (> 8.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 78,
+      "reveal_cluster": 79,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 7.6K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 81,
+      "reveal_cluster": 82,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4242.5K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 86,
+      "reveal_cluster": 87,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 10.5K (> 7.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 87,
+      "reveal_cluster": 88,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4191.9K (> 10.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 114,
+      "reveal_cluster": 115,
+      "question": "O cluster ATUAL eh de VENDA com volume 12.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 12.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 19.3K (> 12.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 12.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 115,
+      "reveal_cluster": 116,
+      "question": "O cluster ATUAL eh de VENDA com volume 19.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 19.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 24.3K (> 19.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 19.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 118,
+      "reveal_cluster": 119,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 3.4K (> 2.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 127,
+      "reveal_cluster": 128,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 12.5K (> 4.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 134,
+      "reveal_cluster": 135,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 3.6K (> 2.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 144,
+      "reveal_cluster": 145,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 2.9K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 146,
+      "reveal_cluster": 147,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.2K (> 1.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 158,
+      "reveal_cluster": 159,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 3.3K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 160,
+      "reveal_cluster": 161,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.4K (> 1.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 162,
+      "reveal_cluster": 163,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.5K (> 2.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 163,
+      "reveal_cluster": 164,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 8.0K (> 6.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 166,
+      "reveal_cluster": 167,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.5K (> 3.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 176,
+      "reveal_cluster": 177,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.5K (> 4.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 193,
+      "reveal_cluster": 194,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.3K (> 1.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 197,
+      "reveal_cluster": 198,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.5K (> 2.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 213,
+      "reveal_cluster": 214,
+      "question": "O cluster ATUAL eh de VENDA com volume 30.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 30.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4192.0K (> 30.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 30.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 220,
+      "reveal_cluster": 221,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 15.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4232.6K (> 15.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 15.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 228,
+      "reveal_cluster": 229,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 44.6K (> 10.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 232,
+      "reveal_cluster": 233,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 14.0K (> 6.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 234,
+      "reveal_cluster": 235,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 13.9K (> 10.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 237,
+      "reveal_cluster": 238,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 29.4K (> 5.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 239,
+      "reveal_cluster": 240,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.4K (> 5.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 244,
+      "reveal_cluster": 245,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.9K (> 3.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 248,
+      "reveal_cluster": 249,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.6K (> 5.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 251,
+      "reveal_cluster": 252,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 11.1K (> 9.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 257,
+      "reveal_cluster": 258,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.8K (> 5.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 258,
+      "reveal_cluster": 259,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 12.7K (> 9.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 264,
+      "reveal_cluster": 265,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.0K (> 3.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 265,
+      "reveal_cluster": 266,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.8K (> 4.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 274,
+      "reveal_cluster": 275,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 23.5K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 275,
+      "reveal_cluster": 276,
+      "question": "O cluster ATUAL eh de VENDA com volume 23.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 23.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 24.8K (> 23.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 23.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 279,
+      "reveal_cluster": 280,
+      "question": "O cluster ATUAL eh de VENDA com volume 177.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 177.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 334.7K (> 177.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 177.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 318,
+      "reveal_cluster": 319,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 156.5K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 322,
+      "reveal_cluster": 323,
+      "question": "O cluster ATUAL eh de VENDA com volume 55.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 55.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 90.2K (> 55.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 55.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 325,
+      "reveal_cluster": 326,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.3K (> 2.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 345,
+      "reveal_cluster": 346,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 20.0K (> 3.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 360,
+      "reveal_cluster": 361,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.4K (> 3.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 430,
+      "reveal_cluster": 431,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 41.1K (> 5.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 454,
+      "reveal_cluster": 455,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 28.9K (> 3.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 462,
+      "reveal_cluster": 463,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.5K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 480,
+      "reveal_cluster": 481,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 13.0K (> 2.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 483,
+      "reveal_cluster": 484,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 119.7K (> 7.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 490,
+      "reveal_cluster": 491,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 100.0K (> 6.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 513,
+      "reveal_cluster": 514,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 55.1K (> 2.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 560,
+      "reveal_cluster": 561,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4177.0K (> 4.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 563,
+      "reveal_cluster": 564,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 11.2K (> 1.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 565,
+      "reveal_cluster": 566,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4189.2K (> 5.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 569,
+      "reveal_cluster": 570,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 2.6K (> 2.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 570,
+      "reveal_cluster": 571,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.6K (> 2.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 580,
+      "reveal_cluster": 581,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.6K (> 3.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 581,
+      "reveal_cluster": 582,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4.7K (> 4.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 583,
+      "reveal_cluster": 584,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4169.7K (> 1.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 602,
+      "reveal_cluster": 603,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 13.9K (> 11.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 607,
+      "reveal_cluster": 608,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 36.8K (> 4.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 608,
+      "reveal_cluster": 609,
+      "question": "O cluster ATUAL eh de VENDA com volume 36.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 36.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 44.5K (> 36.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 36.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 618,
+      "reveal_cluster": 619,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 5.7K (> 1.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 641,
+      "reveal_cluster": 642,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4178.9K (> 4.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 646,
+      "reveal_cluster": 647,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4177.1K (> 5.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 654,
+      "reveal_cluster": 655,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4197.6K (> 6.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 669,
+      "reveal_cluster": 670,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 25.0K (> 6.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 675,
+      "reveal_cluster": 676,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.2K (> 4.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 703,
+      "reveal_cluster": 704,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 31.2K (> 4.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 713,
+      "reveal_cluster": 714,
+      "question": "O cluster ATUAL eh de VENDA com volume 19.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 19.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 27.1K (> 19.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 19.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 723,
+      "reveal_cluster": 724,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 6.4K (> 3.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 724,
+      "reveal_cluster": 725,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 15.9K (> 6.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 728,
+      "reveal_cluster": 729,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 13.1K (> 11.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 730,
+      "reveal_cluster": 731,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.6K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 7.2K (> 4.6K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 740,
+      "reveal_cluster": 741,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 15.7K (> 10.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 757,
+      "reveal_cluster": 758,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 15.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 15.8K (> 15.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 15.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 761,
+      "reveal_cluster": 762,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 16.1K (> 7.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 763,
+      "reveal_cluster": 764,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 16.2K (> 7.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 771,
+      "reveal_cluster": 772,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.8K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 8.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 32.8K (> 8.8K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 8.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 774,
+      "reveal_cluster": 775,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 7.5K (> 2.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 776,
+      "reveal_cluster": 777,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 7.2K (> 2.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 778,
+      "reveal_cluster": 779,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.1K (> 3.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 802,
+      "reveal_cluster": 803,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 16.5K (> 7.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 810,
+      "reveal_cluster": 811,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.9K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 8.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 14.7K (> 8.9K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 8.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 818,
+      "reveal_cluster": 819,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.0K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 17.7K (> 4.0K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 827,
+      "reveal_cluster": 828,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 12.9K (> 5.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 854,
+      "reveal_cluster": 855,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.3K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 7.5K (> 3.3K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 855,
+      "reveal_cluster": 856,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.5K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.1K (> 7.5K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 869,
+      "reveal_cluster": 870,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.7K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4232.6K (> 10.7K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 882,
+      "reveal_cluster": 883,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 10.9K (> 2.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 904,
+      "reveal_cluster": 905,
+      "question": "O cluster ATUAL eh de VENDA com volume 13.2K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 13.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 16.5K (> 13.2K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 13.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 919,
+      "reveal_cluster": 920,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.4K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 9.4K (> 7.4K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    },
+    {
+      "at_cluster": 929,
+      "reveal_cluster": 930,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.1K. Para formar um Excesso de Venda (EV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "EV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume maior forma EV. O cluster revelado tem volume 4230.0K (> 7.1K)."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor entre 2 vendas = AV (Ausencia), nao EV."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com pavio superior",
+          "correct": false,
+          "explain_wrong": "EV nao envolve compras. E sobre volume crescente entre 2 vendas."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

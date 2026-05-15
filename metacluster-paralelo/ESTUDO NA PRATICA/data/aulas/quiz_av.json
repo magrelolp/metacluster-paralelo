@@ -1,0 +1,2526 @@
+{
+  "id": "quiz_av",
+  "title": "Quiz: Ausencia de Venda (AV)",
+  "mode": "quiz",
+  "quiz_type": "av",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Ausencia de Venda (AV) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 81 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 18,
+      "reveal_cluster": 19,
+      "question": "O cluster ATUAL eh de VENDA com volume 46.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 46.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 46.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 18.4K (< 46.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 41,
+      "reveal_cluster": 42,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.0K (< 9.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 47,
+      "reveal_cluster": 48,
+      "question": "O cluster ATUAL eh de VENDA com volume 28.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 28.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 28.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 23.2K (< 28.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 58,
+      "reveal_cluster": 59,
+      "question": "O cluster ATUAL eh de VENDA com volume 106.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 106.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 106.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 57.5K (< 106.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 62,
+      "reveal_cluster": 63,
+      "question": "O cluster ATUAL eh de VENDA com volume 24.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 24.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 24.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 11.6K (< 24.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 72,
+      "reveal_cluster": 73,
+      "question": "O cluster ATUAL eh de VENDA com volume 14.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 14.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 14.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.7K (< 14.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 75,
+      "reveal_cluster": 76,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 1.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 1.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.6K (< 1.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 85,
+      "reveal_cluster": 86,
+      "question": "O cluster ATUAL eh de VENDA com volume 18.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 18.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 18.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.7K (< 18.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 96,
+      "reveal_cluster": 97,
+      "question": "O cluster ATUAL eh de VENDA com volume 54.7K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 54.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 54.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 9.1K (< 54.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 99,
+      "reveal_cluster": 100,
+      "question": "O cluster ATUAL eh de VENDA com volume 18.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 18.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 18.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.6K (< 18.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 100,
+      "reveal_cluster": 101,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.8K (< 4.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 101,
+      "reveal_cluster": 102,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.1K (< 3.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 113,
+      "reveal_cluster": 114,
+      "question": "O cluster ATUAL eh de VENDA com volume 21.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 21.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 21.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 12.2K (< 21.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 116,
+      "reveal_cluster": 117,
+      "question": "O cluster ATUAL eh de VENDA com volume 24.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 24.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 24.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 11.2K (< 24.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 117,
+      "reveal_cluster": 118,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.3K (< 11.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 119,
+      "reveal_cluster": 120,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.2K (< 3.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 142,
+      "reveal_cluster": 143,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.9K (< 10.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 143,
+      "reveal_cluster": 144,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.5K (< 2.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 145,
+      "reveal_cluster": 146,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.9K (< 2.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 157,
+      "reveal_cluster": 158,
+      "question": "O cluster ATUAL eh de VENDA com volume 35.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 35.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 35.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.5K (< 35.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 159,
+      "reveal_cluster": 160,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.9K (< 3.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 161,
+      "reveal_cluster": 162,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.0K (< 4.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 177,
+      "reveal_cluster": 178,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.2K (< 5.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 191,
+      "reveal_cluster": 192,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.8K (< 4.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 192,
+      "reveal_cluster": 193,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 2.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.5K (< 2.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 196,
+      "reveal_cluster": 197,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.2K (< 5.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 198,
+      "reveal_cluster": 199,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.7K (< 4.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 229,
+      "reveal_cluster": 230,
+      "question": "O cluster ATUAL eh de VENDA com volume 44.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 44.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 44.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.3K (< 44.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 233,
+      "reveal_cluster": 234,
+      "question": "O cluster ATUAL eh de VENDA com volume 14.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 14.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 14.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 10.5K (< 14.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 235,
+      "reveal_cluster": 236,
+      "question": "O cluster ATUAL eh de VENDA com volume 13.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 13.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 13.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.0K (< 13.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 236,
+      "reveal_cluster": 237,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.8K (< 7.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 238,
+      "reveal_cluster": 239,
+      "question": "O cluster ATUAL eh de VENDA com volume 29.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 29.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 29.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.0K (< 29.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 256,
+      "reveal_cluster": 257,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.1K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.0K (< 5.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 271,
+      "reveal_cluster": 272,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.6K (< 3.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 276,
+      "reveal_cluster": 277,
+      "question": "O cluster ATUAL eh de VENDA com volume 24.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 24.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 24.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 18.0K (< 24.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 472,
+      "reveal_cluster": 473,
+      "question": "O cluster ATUAL eh de VENDA com volume 18.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 18.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 18.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 12.0K (< 18.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 537,
+      "reveal_cluster": 538,
+      "question": "O cluster ATUAL eh de VENDA com volume 367.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 367.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 367.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 42.6K (< 367.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 559,
+      "reveal_cluster": 560,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.1K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.1K (< 9.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 564,
+      "reveal_cluster": 565,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.8K (< 11.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 568,
+      "reveal_cluster": 569,
+      "question": "O cluster ATUAL eh de VENDA com volume 31.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 31.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 31.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.6K (< 31.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 571,
+      "reveal_cluster": 572,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.8K (< 6.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 582,
+      "reveal_cluster": 583,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.7K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.9K (< 4.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 603,
+      "reveal_cluster": 604,
+      "question": "O cluster ATUAL eh de VENDA com volume 13.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 13.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 13.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.7K (< 13.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 612,
+      "reveal_cluster": 613,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.0K (< 9.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 617,
+      "reveal_cluster": 618,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.9K (< 9.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 629,
+      "reveal_cluster": 630,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 3.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 3.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.2K (< 3.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 634,
+      "reveal_cluster": 635,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.5K (< 7.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 652,
+      "reveal_cluster": 653,
+      "question": "O cluster ATUAL eh de VENDA com volume 36.8K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 36.8K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 36.8K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 10.6K (< 36.8K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 653,
+      "reveal_cluster": 654,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 6.3K (< 10.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 658,
+      "reveal_cluster": 659,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 9.4K (< 10.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 659,
+      "reveal_cluster": 660,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 8.0K (< 9.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 668,
+      "reveal_cluster": 669,
+      "question": "O cluster ATUAL eh de VENDA com volume 16.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 16.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 16.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 6.3K (< 16.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 685,
+      "reveal_cluster": 686,
+      "question": "O cluster ATUAL eh de VENDA com volume 13.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 13.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 13.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.7K (< 13.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 704,
+      "reveal_cluster": 705,
+      "question": "O cluster ATUAL eh de VENDA com volume 31.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 31.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 31.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.0K (< 31.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 725,
+      "reveal_cluster": 726,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 15.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 15.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.1K (< 15.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 729,
+      "reveal_cluster": 730,
+      "question": "O cluster ATUAL eh de VENDA com volume 13.1K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 13.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 13.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.6K (< 13.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 731,
+      "reveal_cluster": 732,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.1K (< 7.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 741,
+      "reveal_cluster": 742,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.7K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 15.7K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 15.7K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.0K (< 15.7K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 742,
+      "reveal_cluster": 743,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.4K (< 5.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 749,
+      "reveal_cluster": 750,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 5.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 5.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.0K (< 5.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 754,
+      "reveal_cluster": 755,
+      "question": "O cluster ATUAL eh de VENDA com volume 27.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 27.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 27.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.8K (< 27.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 762,
+      "reveal_cluster": 763,
+      "question": "O cluster ATUAL eh de VENDA com volume 16.1K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 16.1K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 16.1K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.3K (< 16.1K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 764,
+      "reveal_cluster": 765,
+      "question": "O cluster ATUAL eh de VENDA com volume 16.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 16.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 16.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.9K (< 16.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 775,
+      "reveal_cluster": 776,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.5K (< 7.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 777,
+      "reveal_cluster": 778,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.2K (< 7.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 783,
+      "reveal_cluster": 784,
+      "question": "O cluster ATUAL eh de VENDA com volume 12.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 12.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 12.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.9K (< 12.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 828,
+      "reveal_cluster": 829,
+      "question": "O cluster ATUAL eh de VENDA com volume 12.9K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 12.9K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 12.9K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 5.7K (< 12.9K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 832,
+      "reveal_cluster": 833,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 10.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 10.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 9.4K (< 10.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 833,
+      "reveal_cluster": 834,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 9.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 9.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 3.2K (< 9.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 837,
+      "reveal_cluster": 838,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 11.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 8.2K (< 11.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 838,
+      "reveal_cluster": 839,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 8.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.5K (< 8.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 862,
+      "reveal_cluster": 863,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 6.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 6.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.4K (< 6.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 863,
+      "reveal_cluster": 864,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.4K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 4.4K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 4.4K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 1.9K (< 4.4K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 880,
+      "reveal_cluster": 881,
+      "question": "O cluster ATUAL eh de VENDA com volume 28.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 28.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 28.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.6K (< 28.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 881,
+      "reveal_cluster": 882,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 7.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.4K (< 7.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 905,
+      "reveal_cluster": 906,
+      "question": "O cluster ATUAL eh de VENDA com volume 16.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 16.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 16.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 4.0K (< 16.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 917,
+      "reveal_cluster": 918,
+      "question": "O cluster ATUAL eh de VENDA com volume 33.0K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 33.0K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 33.0K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 8.5K (< 33.0K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 918,
+      "reveal_cluster": 919,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.5K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 8.5K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 8.5K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 7.4K (< 8.5K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 926,
+      "reveal_cluster": 927,
+      "question": "O cluster ATUAL eh de VENDA com volume 12.3K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 12.3K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 12.3K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 6.1K (< 12.3K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 932,
+      "reveal_cluster": 933,
+      "question": "O cluster ATUAL eh de VENDA com volume 29.2K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 29.2K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 29.2K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 17.6K (< 29.2K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    },
+    {
+      "at_cluster": 933,
+      "reveal_cluster": 934,
+      "question": "O cluster ATUAL eh de VENDA com volume 17.6K. Para formar uma Ausencia de Venda (AV), o PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Cluster de Compra",
+          "correct": false,
+          "explain_wrong": "AV sao 2 vendas consecutivas. O proximo precisa ser venda."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Venda com volume MAIOR que 17.6K",
+          "correct": false,
+          "explain_wrong": "Volume maior = EV (Excesso), nao AV. AV tem volume CAINDO."
+        },
+        {
+          "id": "c",
+          "text": "Um Cluster de Venda com volume MENOR que 17.6K",
+          "correct": true,
+          "explain_correct": "Venda + venda com volume menor forma AV. O cluster revelado tem volume 2.8K (< 17.6K)."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster sem direcao definida (delta zero)",
+          "correct": false,
+          "explain_wrong": "AV exige direcao de venda nos dois clusters."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

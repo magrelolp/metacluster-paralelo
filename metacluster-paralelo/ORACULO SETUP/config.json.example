@@ -1,0 +1,13 @@
+{
+    "_comments": "Edite ESTE arquivo apos instalar. Aponte license_server pro seu URL real (https://...). Em prod: check_updates_on_start=true, allow_dev_mode=false, dev_force_blocked=null.",
+    "license_server": "https://license.blackfraudscore.com.br",
+    "github_repo": "DevMaverick42/metacluster_release",
+    "update_asset_pattern": "MetaCluster_",
+    "check_updates_on_start": true,
+    "_grace_help": "Minutos sem contato com server permitidos durante uso. Strict mode = 30min. Server-side TTL do token e 1h. Combina pra anti-pirata: pirata sem internet roda no max ~30min.",
+    "grace_minutes": 30,
+    "telemetry_interval_sec": 30,
+    "allow_dev_mode": true,
+    "_dev_force_blocked_help": "Pra TESTAR a tela de bloqueio: troque null por uma string: EXPIRED, BLOCKED, HARDWARE_MISMATCH, INVALID, NOT_ACTIVATED. Em prod deixe null.",
+    "dev_force_blocked": null
+}

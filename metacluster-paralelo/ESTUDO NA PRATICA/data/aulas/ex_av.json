@@ -1,0 +1,9 @@
+{
+  "id": "ex_av",
+  "title": "Ausencia de Venda (AV)",
+  "mode": "exercise",
+  "exercise_type": "av",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Clique no cluster que e uma Ausencia de Venda (AV).",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

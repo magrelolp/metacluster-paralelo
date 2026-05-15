@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(c:/python314/python.exe mostrar_cluster_terminal.py)",
+      "Bash(c:/python314/python.exe -c \":*)",
+      "Read(//c/Program Files/MetaTrader 5 EXNESS/**)",
+      "Read(//c/Users/NEXUS/Desktop/PYTHON 2025/PYCHAM/PROJETOS/PROJETOS REAIS/DADOS CLUSTERS TERMINAL/$APPDATA/MetaQuotes/**)",
+      "Bash(MT5DATA=$APPDATA/MetaQuotes/Terminal/53785E099C927DB68A545C249CDBCE06 EXPERTS=$MT5DATA/MQL5/Experts ls $EXPERTS/)",
+      "Bash(MT5DATA=$APPDATA/MetaQuotes/Terminal/53785E099C927DB68A545C249CDBCE06 EXPERTS=$MT5DATA/MQL5/Experts 'SRC=c:/Users/NEXUS/Desktop/PYTHON 2025/PYCHAM/PROJETOS/PROJETOS REAIS/DADOS CLUSTERS TERMINAL/ClusterTerminal.mq5' cp $SRC $EXPERTS/ClusterTerminal.mq5 'C:/Program Files/MetaTrader 5 EXNESS/MetaEditor64.exe' /compile:$EXPERTS/ClusterTerminal.mq5 /log:$EXPERTS/ClusterTerminal.log 2)",
+      "Bash(1 sleep:*)",
+      "Read(//c/Users/NEXUS/.claude/projects/c--Users-NEXUS-Desktop-PYTHON-2025-PYCHAM-PROJETOS-PROJETOS-REAIS-DADOS-CLUSTERS-TERMINAL/memory/**)",
+      "WebFetch(domain:www.mql5.com)",
+      "WebFetch(domain:yuclusters.com)",
+      "WebFetch(domain:fxbotreview.com)",
+      "WebFetch(domain:forexautomatedtradingsystem.blogspot.com)",
+      "WebFetch(domain:ea-market.pro)",
+      "WebFetch(domain:eafxstore.com)",
+      "WebFetch(domain:nexusfi.com)",
+      "WebFetch(domain:www.forexin.info)",
+      "WebFetch(domain:forum.ampfutures.com)",
+      "Bash(curl -s -L --max-time 30 \"https://faculdadetrader.com.br/simulador/\")",
+      "Bash(curl -s -L --max-time 30 \"https://faculdadetrader.com.br/simulador/delta\")",
+      "Bash(curl -s -L --max-time 30 \"https://faculdadetrader.com.br/simulador/clusters\")",
+      "WebFetch(domain:faculdadetrader.com.br)"
+    ]
+  }
+}

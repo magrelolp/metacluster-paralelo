@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo na Pratica | Faculdade Trader</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <img src="/assets/logo.png" alt="Faculdade Trader" class="logo-img">
+            <span class="logo-tag">Estudo na Pratica</span>
+        </div>
+        <nav>
+            <a href="/" class="active">Aulas</a>
+            <button id="btn-ranking" class="nav-ranking" type="button"
+                    title="Ver o ranking dos alunos">
+                <span class="nav-trophy">&#127942;</span> Ranking
+            </button>
+            <a href="https://faculdadetrader.com.br/">Site principal</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Aprenda a ler clusters na pratica</h1>
+        <p>Cenarios reais de footprint com narracao ponto a ponto, quizzes interativos e analise guiada das entradas que funcionaram - e das que nao funcionaram.</p>
+    </section>
+
+    <main class="container lessons-section">
+        <div class="category-filter" id="category-filter">
+            <button data-cat="intro" class="active">Introducao</button>
+            <button data-cat="exercicios">Exercicios</button>
+            <button data-cat="quiz">Quizzes</button>
+        </div>
+
+        <div class="lessons-grid" id="lessons-grid">
+            <p style="text-align:center;color:var(--text-muted);grid-column:1/-1;padding:40px 0;">Carregando aulas...</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Faculdade Trader | Estudo na Pratica. Modulo didatico baseado em dados pre-computados.</p>
+        <p style="margin-top:6px;font-size:12px;opacity:0.7;">
+            <a href="https://faculdadetrader.com.br/">faculdadetrader.com.br</a>
+        </p>
+    </footer>
+
+    <script>
+    const PROG_KEY = 'fac_trader_progress_v1';
+    const loadProgress = () => {
+        try { return JSON.parse(localStorage.getItem(PROG_KEY) || '{}'); }
+        catch { return {}; }
+    };
+
+    function mockBars() {
+        const colors = ['#4da3ff', '#ff6b8a', '#4da3ff', '#4da3ff', '#ff6b8a',
+                        '#4da3ff', '#ff6b8a', '#ff6b8a', '#4da3ff', '#ff6b8a',
+                        '#4da3ff', '#4da3ff'];
+        const heights = [40, 65, 55, 80, 45, 90, 72, 60, 85, 50, 70, 55];
+        return `<div class="mock-bars">${
+            colors.map((c, i) => `<i style="background:${c};height:${heights[i]}%"></i>`).join('')
+        }</div>`;
+    }
+
+    function renderCards(lessons) {
+        const grid = document.getElementById('lessons-grid');
+        const progress = loadProgress();
+        if (!lessons || lessons.length === 0) {
+            grid.innerHTML = '<p style="text-align:center;color:var(--text-muted);grid-column:1/-1;padding:40px 0;">Nenhuma aula disponivel ainda.</p>';
+            return;
+        }
+        grid.innerHTML = lessons.map(lesson => {
+            const prog = progress[lesson.id] || {};
+            const pct = prog.completed ? 100 : (prog.viewed ? 50 : 0);
+            const badges = [];
+            if (lesson.quiz) badges.push('<div class="badge quiz">Quiz</div>');
+            else if (lesson.category) badges.push(`<div class="badge">${lesson.category}</div>`);
+            if (prog.completed) badges.push('<div class="badge done" style="top:12px;right:12px;left:auto;">Concluida</div>');
+            return `
+                <a class="lesson-card" href="/aula.html?id=${encodeURIComponent(lesson.id)}" data-cat="${lesson.cat || 'intro'}">
+                    <div class="thumb">
+                        ${badges.join('')}
+                        ${mockBars()}
+                    </div>
+                    <div class="body">
+                        <h3>${lesson.title}</h3>
+                        <p>${lesson.description || ''}</p>
+                        <div class="meta">
+                            <span>${lesson.clusters || '--'} clusters</span>
+                            <span>${lesson.entries || 0} entrada(s)</span>
+                        </div>
+                        <div class="progress-bar"><span style="width:${pct}%"></span></div>
+                    </div>
+                </a>
+            `;
+        }).join('');
+    }
+
+    function filterCards(cat) {
+        const grid = document.getElementById('lessons-grid');
+        const cards = document.querySelectorAll('.lesson-card');
+        // Painel especial de Quizzes: multi-select
+        if (cat === 'quiz') {
+            renderQuizSelector();
+            // Re-query APOS renderQuizSelector criar o panel
+            const panel = document.getElementById('quiz-select-panel');
+            if (panel) panel.style.display = 'block';
+            cards.forEach(c => c.style.display = 'none');
+            const empty = document.getElementById('empty-category');
+            if (empty) empty.style.display = 'none';
+            return;
+        }
+        // Esconde painel de quiz se estivermos em outra categoria
+        const quizPanel = document.getElementById('quiz-select-panel');
+        if (quizPanel) quizPanel.style.display = 'none';
+        // Filtro normal
+        let visible = 0;
+        cards.forEach(card => {
+            const show = card.dataset.cat === cat;
+            card.style.display = show ? '' : 'none';
+            if (show) visible++;
+        });
+        let empty = document.getElementById('empty-category');
+        if (visible === 0 && cards.length > 0) {
+            if (!empty) {
+                empty = document.createElement('p');
+                empty.id = 'empty-category';
+                empty.style.cssText = 'text-align:center;color:var(--text-muted);'
+                    + 'grid-column:1/-1;padding:40px 0;';
+                grid.appendChild(empty);
+            }
+            empty.textContent = 'Nenhuma aula disponivel nessa categoria ainda.';
+            empty.style.display = '';
+        } else if (empty) {
+            empty.style.display = 'none';
+        }
+    }
+
+    // Lista fixa de quizzes disponiveis. Ao adicionar quiz_xx.json em
+    // /data/aulas/, adicionar aqui tambem.
+    const QUIZ_OPTIONS = [
+        { type: 'ec', title: 'Excesso de Compra (EC)', available: true },
+        { type: 'ac', title: 'Ausencia de Compra (AC)', available: true },
+        { type: 'ev', title: 'Excesso de Venda (EV)', available: true },
+        { type: 'av', title: 'Ausencia de Venda (AV)', available: true },
+        { type: 'pc', title: 'Progressao de Compra (P.C)', available: true },
+        { type: 'rc', title: 'Regressao de Compra (R.C)', available: true },
+        { type: 'pv', title: 'Progressao de Venda (P.V)', available: true },
+        { type: 'rv', title: 'Regressao de Venda (R.V)', available: true },
+        { type: 'ex_sai_topo', title: 'Excesso que Sai no Topo', available: true },
+        { type: 'ex_sai_fundo', title: 'Excesso que Sai no Fundo', available: true },
+        { type: 'quebra_topo', title: 'Quebra de um Cluster no Topo', available: true },
+        { type: 'quebra_fundo', title: 'Quebra de um Cluster no Fundo', available: true },
+    ];
+
+    function renderQuizSelector() {
+        let panel = document.getElementById('quiz-select-panel');
+        if (!panel) {
+            panel = document.createElement('div');
+            panel.id = 'quiz-select-panel';
+            panel.className = 'quiz-select-panel';
+            const main = document.querySelector('main.container');
+            main.insertBefore(panel, document.getElementById('lessons-grid'));
+        }
+        const opts = QUIZ_OPTIONS.map(q => `
+            <label class="quiz-opt ${q.available ? '' : 'disabled'}">
+                <input type="checkbox" value="${q.type}"
+                    ${q.available ? '' : 'disabled'}>
+                <span class="quiz-opt-title">${q.title}</span>
+                ${q.available ? ''
+                    : '<span class="quiz-opt-soon">(em breve)</span>'}
+            </label>
+        `).join('');
+        panel.innerHTML = `
+            <div class="quiz-select-head">
+                <h2>Quizzes</h2>
+                <p>Escolha quais quizzes voce quer fazer. Clique em
+                <b>Iniciar</b> e os quizzes selecionados serao encadeados.</p>
+            </div>
+            <div class="quiz-opts-grid">${opts}</div>
+            <div class="quiz-select-actions">
+                <button id="quiz-select-all" class="q-btn">Selecionar todos</button>
+                <button id="quiz-select-none" class="q-btn">Limpar</button>
+                <button id="quiz-start" class="q-btn q-btn-primary">
+                    Iniciar Quiz (<span id="quiz-count">0</span>)
+                </button>
+            </div>
+        `;
+        const updateCount = () => {
+            const n = panel.querySelectorAll(
+                'input[type="checkbox"]:checked').length;
+            document.getElementById('quiz-count').textContent = n;
+        };
+        panel.addEventListener('change', updateCount);
+        document.getElementById('quiz-select-all').addEventListener('click',
+            () => {
+                panel.querySelectorAll('input[type="checkbox"]:not(:disabled)')
+                    .forEach(c => c.checked = true);
+                updateCount();
+            });
+        document.getElementById('quiz-select-none').addEventListener('click',
+            () => {
+                panel.querySelectorAll('input[type="checkbox"]')
+                    .forEach(c => c.checked = false);
+                updateCount();
+            });
+        document.getElementById('quiz-start').addEventListener('click', () => {
+            const selected = Array.from(
+                panel.querySelectorAll('input[type="checkbox"]:checked'))
+                .map(c => c.value);
+            if (selected.length === 0) {
+                alert('Selecione pelo menos 1 quiz pra iniciar.');
+                return;
+            }
+            if (selected.length === 1) {
+                // So 1 quiz: vai direto pra ele
+                window.location.href =
+                    `/aula.html?id=quiz_${selected[0]}`;
+            } else {
+                // Multi-quiz: usa id=quiz_multi + types=ec,pv,...
+                window.location.href =
+                    `/aula.html?id=quiz_multi&types=${selected.join(',')}`;
+            }
+        });
+    }
+
+    document.getElementById('category-filter').addEventListener('click', (e) => {
+        if (e.target.tagName !== 'BUTTON') return;
+        document.querySelectorAll('#category-filter button').forEach(b => b.classList.remove('active'));
+        e.target.classList.add('active');
+        filterCards(e.target.dataset.cat);
+    });
+
+    // Se a URL vier com ?cat=xxx, ativa esse filtro ao inves do default
+    // (usado pelos back-links de exercicios/quizzes). EXCECAO: cat=quiz
+    // e ignorado. APOS aplicar o filtro, LIMPA a URL pra que qualquer
+    // reload volte pra pagina inicial (Introducao).
+    const urlParams = new URLSearchParams(window.location.search);
+    const desiredCat = urlParams.get('cat');
+    if (desiredCat && desiredCat !== 'quiz') {
+        const btn = document.querySelector(
+            `#category-filter button[data-cat="${desiredCat}"]`);
+        if (btn) {
+            document.querySelectorAll('#category-filter button')
+                .forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+    }
+    // Limpa a URL sempre (evita que reload fique grudado na mesma tab)
+    if (desiredCat) {
+        try { history.replaceState({}, '', '/'); } catch {}
+    }
+
+    fetch('/data/lessons.json', { cache: 'no-store' })
+        .then(r => r.json())
+        .then(data => {
+            renderCards(data.lessons);
+            // Aplica filtro default (Introducao) apos renderizar os cards
+            const active = document.querySelector('#category-filter button.active');
+            if (active) filterCards(active.dataset.cat);
+        })
+        .catch(err => {
+            document.getElementById('lessons-grid').innerHTML =
+                `<p style="text-align:center;color:#c44;grid-column:1/-1;padding:40px 0;">Erro ao carregar aulas: ${err.message}</p>`;
+        });
+    </script>
+    <script src="/js/fancy_popup.js"></script>
+    <script src="/js/social.js"></script>
+    <script>
+        document.getElementById('btn-ranking')
+            .addEventListener('click', () => {
+                if (window.Social) window.Social.openRanking();
+            });
+    </script>
+</body>
+</html>

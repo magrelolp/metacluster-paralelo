@@ -1,0 +1,12 @@
+{
+  "platform": "MT5",
+  "platform_choice_remembered": false,
+  "license_server": "https://license.blackfraudscore.com.br",
+  "github_repo": "DevMaverick42/metacluster_release",
+  "update_asset_pattern": "MetaCluster_",
+  "check_updates_on_start": true,
+  "grace_minutes": 30,
+  "telemetry_interval_sec": 30,
+  "allow_dev_mode": true,
+  "dev_force_blocked": null
+}

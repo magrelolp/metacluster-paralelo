@@ -1,0 +1,9 @@
+{
+  "id": "ex_quebra_topo",
+  "title": "Quebra de um Cluster no Topo",
+  "mode": "exercise",
+  "exercise_type": "quebra_topo",
+  "data_ref": "demo_dias_reais",
+  "instructions": "Identifique uma Quebra de um Cluster no Topo. Clique nos 4 clusters CONSECUTIVOS: 3 Compras (a 3a com volume maior que a 2a = EC) + 1 Venda com a POC no terco do meio ou no terco de baixo do cluster.",
+  "hide_markers": "EC,AC,EV,AV,PC,RC,PV,RV,EX.TOPO,EX.FUNDO,P.C,R.C,P.V,R.V"
+}

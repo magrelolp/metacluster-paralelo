@@ -1,0 +1,17 @@
+CONTRATO DE LICENCA DE USO — METACLUSTER
+=========================================
+
+Este e um software proprietario. Ao usar voce concorda em:
+
+1. NAO redistribuir, vender, alugar ou compartilhar copias.
+2. NAO realizar engenharia reversa, descompilacao ou desmontagem.
+3. NAO modificar, adaptar ou criar trabalhos derivados.
+4. Usar APENAS no PC vinculado a sua licenca.
+5. Aceitar coleta de telemetria operacional para fins de seguranca,
+   suporte e melhoria do servico.
+
+A licenca pode ser revogada em caso de violacao destes termos.
+
+Para transferir a licenca para outro PC, acesse o portal do usuario.
+
+(C) 2026 MetaCluster. Todos os direitos reservados.

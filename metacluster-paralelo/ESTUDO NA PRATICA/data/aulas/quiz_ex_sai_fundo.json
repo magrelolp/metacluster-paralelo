@@ -1,0 +1,852 @@
+{
+  "id": "quiz_ex_sai_fundo",
+  "title": "Quiz: Excesso que Sai no Fundo (EX.SAI Fundo)",
+  "mode": "quiz",
+  "quiz_type": "ex_sai_fundo",
+  "data_ref": "demo_dias_reais",
+  "dataset_idx": 0,
+  "variant_step": 0.15,
+  "variant_delta": 1500,
+  "intro": "Animacao de clusters reais. Pausa ANTES de cada Excesso que Sai no Fundo (EX.SAI Fundo) e pergunta o que deveria vir a seguir. O proximo cluster sera revelado com contorno verde (acerto) ou vermelho (erro). Cada execucao usa posicoes aleatorias entre as 27 disponiveis.",
+  "questions_pool": [
+    {
+      "at_cluster": 25,
+      "reveal_cluster": 26,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.1K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 11.1K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 12.8K (> 11.1K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 11.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 42,
+      "reveal_cluster": 43,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.0K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 2.0K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 9.1K (> 2.0K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 2.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 63,
+      "reveal_cluster": 64,
+      "question": "O cluster ATUAL eh de VENDA com volume 11.6K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 11.6K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 18.4K (> 11.6K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 11.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 67,
+      "reveal_cluster": 68,
+      "question": "O cluster ATUAL eh de VENDA com volume 8.2K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 8.2K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 10.2K (> 8.2K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 8.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 81,
+      "reveal_cluster": 82,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 2.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4242.5K (> 2.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 87,
+      "reveal_cluster": 88,
+      "question": "O cluster ATUAL eh de VENDA com volume 10.5K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 10.5K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4191.9K (> 10.5K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 10.5K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 134,
+      "reveal_cluster": 135,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.2K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 2.2K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 3.6K (> 2.2K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 2.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 146,
+      "reveal_cluster": 147,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 1.9K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4.2K (> 1.9K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 166,
+      "reveal_cluster": 167,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.2K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 3.2K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 5.5K (> 3.2K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 3.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 220,
+      "reveal_cluster": 221,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.4K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 15.4K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4232.6K (> 15.4K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 15.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 244,
+      "reveal_cluster": 245,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 3.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 9.9K (> 3.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 3.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 251,
+      "reveal_cluster": 252,
+      "question": "O cluster ATUAL eh de VENDA com volume 9.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 9.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 11.1K (> 9.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 9.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 265,
+      "reveal_cluster": 266,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.0K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 4.0K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4.8K (> 4.0K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 318,
+      "reveal_cluster": 319,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 2.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 156.5K (> 2.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 2.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 483,
+      "reveal_cluster": 484,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.6K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 7.6K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 119.7K (> 7.6K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 7.6K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 583,
+      "reveal_cluster": 584,
+      "question": "O cluster ATUAL eh de VENDA com volume 1.9K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 1.9K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4169.7K (> 1.9K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 1.9K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 608,
+      "reveal_cluster": 609,
+      "question": "O cluster ATUAL eh de VENDA com volume 36.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 36.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 44.5K (> 36.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 36.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 646,
+      "reveal_cluster": 647,
+      "question": "O cluster ATUAL eh de VENDA com volume 5.7K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 5.7K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4177.1K (> 5.7K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 5.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 654,
+      "reveal_cluster": 655,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.3K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 6.3K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 4197.6K (> 6.3K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 6.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 669,
+      "reveal_cluster": 670,
+      "question": "O cluster ATUAL eh de VENDA com volume 6.3K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 6.3K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 25.0K (> 6.3K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 6.3K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 675,
+      "reveal_cluster": 676,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.1K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 4.1K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 6.2K (> 4.1K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 4.1K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 713,
+      "reveal_cluster": 714,
+      "question": "O cluster ATUAL eh de VENDA com volume 19.8K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 19.8K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 27.1K (> 19.8K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 19.8K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 757,
+      "reveal_cluster": 758,
+      "question": "O cluster ATUAL eh de VENDA com volume 15.7K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 15.7K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 15.8K (> 15.7K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 15.7K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 778,
+      "reveal_cluster": 779,
+      "question": "O cluster ATUAL eh de VENDA com volume 3.2K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 3.2K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 9.1K (> 3.2K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 3.2K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 818,
+      "reveal_cluster": 819,
+      "question": "O cluster ATUAL eh de VENDA com volume 4.0K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 4.0K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 17.7K (> 4.0K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 4.0K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 882,
+      "reveal_cluster": 883,
+      "question": "O cluster ATUAL eh de VENDA com volume 2.4K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 2.4K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 10.9K (> 2.4K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 2.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    },
+    {
+      "at_cluster": 919,
+      "reveal_cluster": 920,
+      "question": "O cluster ATUAL eh de VENDA com volume 7.4K. Estamos analisando um possivel Excesso que Sai no Fundo (EX.SAI Fundo). O PROXIMO cluster precisa ser:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma Venda com volume MAIOR que 7.4K (VALE da exaustao)",
+          "correct": true,
+          "explain_correct": "O 2o cluster de um EX.SAI Fundo e a venda com volume maior (EV). O cluster revelado tem volume 9.4K (> 7.4K). Faltam 2 compras pra completar."
+        },
+        {
+          "id": "b",
+          "text": "Um Cluster de Compra com volume alto",
+          "correct": false,
+          "explain_wrong": "O EX.SAI Fundo comeca com 2 VENDAS (a 2a com volume maior). A compra vem depois."
+        },
+        {
+          "id": "c",
+          "text": "Uma Venda com volume MENOR que 7.4K",
+          "correct": false,
+          "explain_wrong": "Volume menor seria AV, nao a 2a venda de um EX.SAI Fundo."
+        },
+        {
+          "id": "d",
+          "text": "Um Cluster de Compra com POC no terco baixo",
+          "correct": false,
+          "explain_wrong": "No EX.SAI Fundo a 2a posicao e de VENDA com volume maior."
+        }
+      ]
+    }
+  ],
+  "questions_per_run": 3,
+  "min_spacing": 60
+}

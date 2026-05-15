@@ -1,0 +1,1195 @@
+[
+  {
+    "name": "EXCESSO QUE SAI NO TOPO",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "EX.SAI Topo",
+        "cluster_num": 2,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "POC Cross DOWN",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": 2
+      },
+      {
+        "type": "AV ou RV",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Nivel Grande Compra Abaixo OU POC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 50,
+        "poc_ref_cluster": 3
+      },
+      {
+        "type": "AC ou RC ou EC ou PC",
+        "cluster_num": 4,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [
+      {
+        "type": "Proximo Swing pra Baixo"
+      },
+      {
+        "type": "Excesso que Sai no Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Ultimo Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Fundo",
+        "min_pct": 0
+      }
+    ],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 5,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "RETRAÇÃO UM CLUSTER",
+    "direction": "BUY",
+    "conditions": [],
+    "order_conditions": [],
+    "entry_type": "POC - N passos abaixo",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [],
+    "sl_enabled": true,
+    "sl_conditions": [],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [
+      {
+        "body_type": "Corpo",
+        "body_source": "Media 5",
+        "delta_threshold_pct": 70,
+        "price_tolerance_steps": 0,
+        "direction": "Auto",
+        "tp_value": 1200,
+        "tp_type": "Pips fixos",
+        "sl_value": 1200,
+        "sl_type": "Pips fixos",
+        "overshoot_pct": 0,
+        "trend_filter_pct": 80
+      }
+    ]
+  },
+  {
+    "name": "EX. TOPO BATE RC",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "EX.SAI Topo",
+        "cluster_num": 2,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Excesso Venda (EV)",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Nivel Grande Venda Abaixo OU POC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 90,
+        "poc_ref_cluster": 2
+      },
+      {
+        "type": "Nivel Grande Compra Abaixo OU POC",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 90,
+        "poc_ref_cluster": 0
+      },
+      {
+        "type": "Regressao Compra (RC)",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "TOPO AC EXAUSTAO (IA)",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Cluster Venda",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Ausencia Compra (AC)",
+        "cluster_num": 1,
+        "value": 0,
+        "min_pct": 20,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "EC ou PC",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 30,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [
+      {
+        "type": "Ultimo Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Swing pra Baixo",
+        "min_pct": 0
+      }
+    ],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 5,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "EX. FUNDO BATE PC (IA)",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "EX.SAI Fundo",
+        "cluster_num": 2,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Excesso Compra (EC)",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Nivel Grande Venda Acima OU POC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 90,
+        "poc_ref_cluster": 2
+      },
+      {
+        "type": "Nivel Grande Compra Acima OU POC",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 90,
+        "poc_ref_cluster": 0
+      },
+      {
+        "type": "Progressao Venda (PV)",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "EV ROMPE POC COMPRA (IA)",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "Excesso Venda (EV)",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 30,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Cluster Compra",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Cluster Venda",
+        "cluster_num": 1,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Nivel Grande Venda Abaixo OU POC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 90,
+        "poc_ref_cluster": 1
+      },
+      {
+        "type": "Corpo Grande",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 150,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Maioria Niveis Venda",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 60,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "POC no Terco Alto",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [
+      {
+        "type": "Ultimo Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Swing pra Baixo",
+        "min_pct": 0
+      },
+      {
+        "type": "Excesso que Sai no Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Fundo",
+        "min_pct": 0
+      }
+    ],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 5,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "RETRAÇÃO SELL ONLY (IA)",
+    "direction": "BUY",
+    "conditions": [],
+    "order_conditions": [],
+    "entry_type": "POC - N passos abaixo",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [],
+    "sl_enabled": true,
+    "sl_conditions": [],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "order_execution": "MARKET",
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [
+      {
+        "body_type": "Corpo",
+        "body_source": "Media 5",
+        "delta_threshold_pct": 80,
+        "price_tolerance_steps": 0,
+        "direction": "Auto",
+        "tp_value": 3,
+        "tp_type": "Passos",
+        "sl_value": 5,
+        "sl_type": "Passos",
+        "overshoot_pct": 0,
+        "trend_filter_pct": 50,
+        "only_forming_dir": "BUY"
+      }
+    ],
+    "gamma_conditions": []
+  },
+  {
+    "name": "TOPO EC VENDE (IA)",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "EC ou PC",
+        "cluster_num": 1,
+        "value": 0,
+        "min_pct": 50,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Cluster Venda",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Perto do Ultimo Topo",
+        "cluster_num": 1,
+        "value": 0,
+        "min_pct": 10,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [
+      {
+        "type": "Ultimo Fundo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Swing pra Baixo",
+        "min_pct": 0
+      },
+      {
+        "type": "Excesso que Sai no Fundo",
+        "min_pct": 0
+      }
+    ],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 10,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": []
+  },
+  {
+    "name": "CALL WALL REJECTION (IA)",
+    "direction": "SELL",
+    "conditions": [],
+    "order_conditions": [],
+    "entry_type": "POC do Cluster",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": [
+      {
+        "line_type": "Call Wall",
+        "line_variant": "qualquer",
+        "cluster_num": 0,
+        "event": "Toca",
+        "distance_value": 0,
+        "distance_mode": "passos",
+        "merged": false,
+        "direction": "SELL",
+        "entry_type": "POC do Cluster",
+        "entry_cluster": 0,
+        "entry_steps": 0,
+        "tp_type": "Passos",
+        "tp_value": 5,
+        "sl_enabled": true,
+        "sl_type": "Passos",
+        "sl_value": 4
+      }
+    ]
+  },
+  {
+    "name": "QUEBRA UM CLUSTER TOPO",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Cluster Venda",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Excesso Compra",
+        "cluster_num": 1,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Cluster Compra",
+        "cluster_num": 2,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "Cluster Compra",
+        "cluster_num": 3,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "POC Venda no Terco Medio ou Baixo",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      },
+      {
+        "type": "POC Vol >= X% da POC do C#",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 50,
+        "poc_ref_cluster": 1
+      },
+      {
+        "type": "POC <= POC do C#",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": 1
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "RETRAÇÃO SELL ONLY 2 (IA)",
+    "direction": "BUY",
+    "conditions": [],
+    "order_conditions": [],
+    "entry_type": "POC - N passos abaixo",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [],
+    "sl_enabled": true,
+    "sl_conditions": [],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [
+      {
+        "body_type": "Corpo",
+        "body_source": "Media 10",
+        "delta_threshold_pct": 70,
+        "price_tolerance_steps": 0,
+        "direction": "Auto",
+        "tp_value": 3,
+        "tp_type": "Passos",
+        "sl_value": 1300,
+        "sl_type": "Pips fixos",
+        "overshoot_pct": 0,
+        "trend_filter_pct": 80,
+        "only_forming_dir": "BUY",
+        "min_absorption_levels": 1,
+        "absorption_region": "auto"
+      }
+    ],
+    "gamma_conditions": []
+  },
+  {
+    "name": "QUEBRA LIQ PV",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "Quebra Liq PV",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1,
+        "pv_offset_steps": 0,
+        "pv_ref_point": "abertura",
+        "poc_dir": "compra",
+        "after_poc_dir": "compra"
+      }
+    ],
+    "order_conditions": [
+      {
+        "type": "Proximo Topo",
+        "min_pct": 0
+      },
+      {
+        "type": "Ultimo Topo",
+        "min_pct": 0
+      },
+      {
+        "type": "Proximo Swing pra Cima",
+        "min_pct": 0
+      }
+    ],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "RETRACAO POC PV SELL",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Retracao POC PV",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 1,
+        "poc_ref_cluster": -1,
+        "proximity_levels": 3,
+        "use_forming": true,
+        "aproximar_forming_levels": 0,
+        "eval_mode": "forming"
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "ORDEM RAPIDA",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Retracao POC PV",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 1,
+        "poc_ref_cluster": -1,
+        "proximity_levels": 3,
+        "aproximar_forming_levels": 1,
+        "eval_mode": "forming",
+        "max_triggers": 1,
+        "c0_dir": "compra",
+        "buy_type": "qualquer",
+        "forming_delta_block_pct": 70
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 2,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 5,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 200,
+    "trailing_step_pts": 500,
+    "order_execution": "MARKET",
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "RETRACAO POC PC BUY",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "Retracao POC PC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 1,
+        "poc_ref_cluster": -1,
+        "proximity_levels": 3,
+        "use_forming": true,
+        "aproximar_forming_levels": 0,
+        "eval_mode": "forming",
+        "c0_dir": "ambos",
+        "ref_poc_position": "primeiro nivel",
+        "ref_poc_or_pavio": true,
+        "mode_aproximar": true,
+        "mode_romper": true,
+        "mode_tocar": true,
+        "aproximar_levels": 4,
+        "snap_swing_fundo": true
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "POC da PC (Retracao)",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "order_execution": "LIMIT",
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "ORDEM RAPIDA 2",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "Retracao POC PC",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 1,
+        "poc_ref_cluster": -1,
+        "proximity_levels": 3,
+        "aproximar_forming_levels": 1,
+        "eval_mode": "forming",
+        "max_triggers": 1,
+        "c0_dir": "venda",
+        "buy_type": "qualquer",
+        "forming_delta_block_pct": 70
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 2,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 5,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 200,
+    "trailing_step_pts": 500,
+    "order_execution": "MARKET",
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "PROXIMOS TOPOS",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Forming Toca Topo",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "require_ac_av": true
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Preco do Toque",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 200,
+    "trailing_step_pts": 500,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "PROXIMOS FUNDOS",
+    "direction": "BUY",
+    "conditions": [
+      {
+        "type": "Forming Toca Fundo",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "require_ac_av": true
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Preco do Toque",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 200,
+    "trailing_step_pts": 500,
+    "sound_open_enabled": true,
+    "sound_open_file": "open.wav",
+    "sound_win_enabled": true,
+    "sound_win_file": "win1.wav",
+    "sound_loss_enabled": true,
+    "sound_loss_file": "loss.wav",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  },
+  {
+    "name": "AUSENCIA COMPRA NA PV",
+    "direction": "SELL",
+    "conditions": [
+      {
+        "type": "Ausencia Compra na PV",
+        "cluster_num": 0,
+        "value": 0,
+        "min_pct": 0,
+        "poc_ref_cluster": -1
+      }
+    ],
+    "order_conditions": [],
+    "entry_type": "Fechamento do Cluster N",
+    "entry_cluster": "0",
+    "entry_steps": "0",
+    "tp_conditions": [
+      {
+        "type": "Passos",
+        "value": 3,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "sl_enabled": true,
+    "sl_conditions": [
+      {
+        "type": "Passos",
+        "value": 7,
+        "cluster_num": 0,
+        "reference": "POC",
+        "steps": 0
+      }
+    ],
+    "enabled": false,
+    "breakeven_pts": 0,
+    "trailing_step_pts": 0,
+    "order_execution": "MARKET",
+    "sound_open_enabled": false,
+    "sound_open_file": "",
+    "sound_win_enabled": false,
+    "sound_win_file": "",
+    "sound_loss_enabled": false,
+    "sound_loss_file": "",
+    "close_conditions": [],
+    "forming_conditions": [],
+    "gamma_conditions": []
+  }
+]
