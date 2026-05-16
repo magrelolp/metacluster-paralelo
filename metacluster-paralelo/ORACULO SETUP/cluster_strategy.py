@@ -11,6 +11,44 @@ import json
 import os
 from datetime import datetime
 
+# -----------------------------------------------------------------------------
+# Import de tipos extras da arquitetura modular app/
+# Esses types sao a "fonte da verdade" — este arquivo apenas estende as listas.
+# -----------------------------------------------------------------------------
+try:
+    from app.core.analyzer import (
+        EXTRA_CONDITION_TYPES,
+        EXTRA_ORDER_COND_BUY,
+        EXTRA_ORDER_COND_SELL,
+        EXTRA_MIN_PCT_TYPES,
+        NIVEL_GRANDE_TYPES,
+        POC_VOL_TYPES,
+        POC_REF_ONLY_TYPES,
+        WICK_PATTERN_TYPES,
+        WICK_COUNT_TYPES,
+        get_retracao_eval_mode,
+        patched_update_cond_min_pct,
+        patched_update_cond_wick_pattern,
+        patched_update_cond_field,
+    )
+    _HAS_APP_ANALYZER = True
+except ImportError:
+    # Fallback: app/ nao esta disponivel (ex: execucao standalone)
+    EXTRA_CONDITION_TYPES = []
+    EXTRA_ORDER_COND_BUY = []
+    EXTRA_ORDER_COND_SELL = []
+    EXTRA_MIN_PCT_TYPES = set()
+    NIVEL_GRANDE_TYPES = set()
+    POC_VOL_TYPES = set()
+    POC_REF_ONLY_TYPES = set()
+    WICK_PATTERN_TYPES = set()
+    WICK_COUNT_TYPES = set()
+    get_retracao_eval_mode = None
+    patched_update_cond_min_pct = None
+    patched_update_cond_wick_pattern = None
+    patched_update_cond_field = None
+    _HAS_APP_ANALYZER = False
+
 # ============================================================
 # DATA LOADER
 # ============================================================
@@ -2316,6 +2354,17 @@ ORDER_OPEN_COND_SELL = [
     "Proximo Fundo",               # zona = cluster do proximo fundo
     "Ultimo Fundo",                # zona = cluster do ultimo fundo
 ]
+
+# -----------------------------------------------------------------------------
+# Extensao automatica com types da arquitetura modular (app/core/analyzer.py)
+# Se app/ estiver disponivel, adiciona ~98 condition types + order conditions.
+# -----------------------------------------------------------------------------
+if _HAS_APP_ANALYZER and EXTRA_CONDITION_TYPES:
+    CONDITION_TYPES.extend(EXTRA_CONDITION_TYPES)
+if _HAS_APP_ANALYZER and EXTRA_ORDER_COND_BUY:
+    ORDER_OPEN_COND_BUY.extend(EXTRA_ORDER_COND_BUY)
+if _HAS_APP_ANALYZER and EXTRA_ORDER_COND_SELL:
+    ORDER_OPEN_COND_SELL.extend(EXTRA_ORDER_COND_SELL)
 
 TP_TYPES = [
     "Pips fixos",
